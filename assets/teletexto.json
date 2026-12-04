@@ -1,69 +1,69 @@
 {
-  "generatedAt": "2026-12-03T06:19:08.807Z",
+  "generatedAt": "2026-12-04T07:32:22.715Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
         {
-          "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-          "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-          "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly suspected of being a Chinese spy.\nThe top Republicans and Democrats of the House Foreign Affairs and China Committees learned Wednesday that Huang's apparent affair partner, Megaspeed executive Alice Huang (no relation), had gone as far as to ask the Nvidia CEO for a job at his company …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-03T02:27:25.000Z"
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+          "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX.\nThe reason they avoided the topic was clear from the get-go: Tesla said don't ask. In her introductory remarks, the company's board chair, Robyn Denholm, acknowledged that she was leading the special committee at Tesla that's exploring the merger. But other than that, she said the topic was off the table for the shareholder meeting:\nWe continue to work closely with our a …\n\nRead the full story at The Verge.",
+          "isoDate": "2026-12-04T00:06:25.000Z"
         },
         {
-          "title": "Here's what we know about China's recent test of a space weapon",
-          "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-          "summary": "The test unfolded several hundred miles above Earth in late October.",
-          "isoDate": "2026-12-03T00:54:35.000Z"
+          "title": "Silicon Valley, is this your king?",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "summary": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-03T23:15:00.000Z"
         },
         {
-          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-          "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-          "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as of this writing, is already more than $25,000.\nThe Vault contains \"games, consoles, controllers, collectibles, statues, promotional materials, posters, accessories, strategy guides, and memorabilia,\" according to GameStop. You can browse a full list of the collection in a spreadsheet shared by the …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-02T23:27:44.000Z"
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies.\nRumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and  …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-03T22:59:14.000Z"
         },
         {
-          "title": "The iPhone Duo might have more hinge issues",
-          "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-          "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the Duo as well, according to Bloomberg, including reporting \"what appears to be bubbling or a protrusion from the hinge underneath the screen\" and \"issues with the enclosure becoming loose or misaligned.\"\nApple didn't immediately reply to a request for comment. The company has also started repairing broken iPho …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-02T23:04:30.000Z"
+          "title": "The NSA's six steps to prepare for post-quantum cryptography",
+          "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+          "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+          "isoDate": "2026-12-03T22:46:16.000Z"
         },
         {
-          "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-          "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-          "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use.\nAs detailed in a blog post:\nTo make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. Previously, separate badges appeared when features like recording, transcription, or Take notes for me were active at the same time. With this update, active indicators briefly expand when started and then combine into a single Capturing badge.\nYou can hover over the badge to open the \"Meeting activity\" tray and see wha …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-02T22:02:39.000Z"
+          "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+          "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+          "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+          "isoDate": "2026-12-03T22:27:30.000Z"
         },
         {
-          "title": "Our 24 favorite Michael Caine performances",
-          "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-          "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-          "isoDate": "2026-12-02T21:59:12.000Z"
+          "title": "9 big moments from Jensen Huang’s hearing",
+          "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+          "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was threatened with possible prosecution if he was caught lying and urged to resign.\nHuang stepped down from his role on November 12th after reports about his affairs surfaced, but the board reinstated him just weeks later, citing input from government officials that his return \"poses no nationa …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-03T21:47:18.000Z"
         },
         {
-          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-          "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-          "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-          "isoDate": "2026-12-02T21:41:40.000Z"
+          "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+          "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+          "isoDate": "2026-12-03T21:38:30.000Z"
         },
         {
-          "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-          "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-          "summary": "The desk-friendly Cricut Joy 2 is great for making small design projects. | Photo by Sheena Vasani / The Verge\t\n\nSome of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy the blue Cricut Joy 2 Ultimate Plus Bundle with a month of Cricut Access and materials to make up to 150 projects for $139 ($60 off) at Cricut, matching its Black Friday all-time low price. \nCricut Joy 2\nThe Cricut Joy 2 is a small crafting machine designed for smaller projects, including custom cards, stickers, vinyl decals, labels, bookmarks, and iron-ons. It can cut designs up to 4.5 inches wide and brings Cricut’s Print Then Cut feature to its entry-level lineup. Read our review.\n\nWhere to Buy:\n\n $159 $110.79 at Amazon (55-project bundle)\n $199 $139 at Cricut (150-project bundle and one-month subscription)\n\nIn addition to a free month of Cricut Access, the Ultimate Plus Bundle includes a bunch of supplies and tools that cheaper bundles lack. You get the Cricut EasyPress Mini LT heat press, a pressing mat, and iron-on sheets for making custom T-shirts and tote bags, along with colorful cardstock, insert cards, and markers for creating greeting cards and gift tags. There’s also printable vinyl for making stickers, adhesive vinyl and transfer tape for personalizing water bottles and ornaments, plus crafting tools like scissors, tweezers, and a portable trimmer.\nI reviewed the Cricut Joy 2 earlier this year and, as someone new to Cricut machines, I was surprised by how much I loved using it. The desk-friendly machine can quickly and precisely cut and draw on a variety of materials. While the companion Design Space app comes with a bit of a learning curve for beginners, the hundreds of template and guided projects available through Cricut Access ($9.99 a month after the free trial included with the Ultimate Plus bundle) helped me get the hang of things within a couple of days. In fact, just a few hours after setting up the machine, I had already made several personalized stickers, labels, and even a bookmark.\nAlternatively, the smaller Essential Bundle, which lacks the heat press and subscription but includes supplies for up to 55 projects, is on sale for $110.79 ($50 off) at Amazon — though bear in mind that it may not arrive by Christmas. \nRead our Cricut Joy 2 hands-on impressions.",
-          "isoDate": "2026-12-02T21:00:00.000Z"
+          "title": "Congress to Jensen: Seriously?",
+          "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+          "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few decades he ran Nvidia, he reminded lawmakers, he was building a chip company that powered advanced graphics for video games.\n\"The company that we became is not the company I built,\" Huang told the Senate Banking Committee on Thursday. It's \"sinking in deeply\" now that \"I must be more careful,\" he said.\n\nIt's \"sinking in deeply\" now tha …\n\nRead the full story at The Verge.",
+          "isoDate": "2026-12-03T21:36:56.000Z"
         },
         {
-          "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-          "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-          "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-          "isoDate": "2026-12-02T20:35:19.000Z"
+          "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+          "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+          "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down.\nGillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business World,\" highlighted his history as a gamer in a Twitch blog post. He said that \"gaming and online communities have been part of my life and my family's life for decades\" and noted that his first \"real game\" was King's Quest. He also highlighted how he competed on \"Google's internal esports Overwatch team,\" that he has been Discord's bo …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-03T21:33:10.000Z"
         },
         {
-          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-          "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-          "isoDate": "2026-12-02T19:21:36.000Z"
+          "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+          "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+          "summary": "The Google Nest WiFi Pro router looks right at home on a bookshelf. | Photo: Jennifer Pattison Tuohy / The Verge\t\n\nWhen it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping my home with fast, consistent Wi-Fi without having to look at a browser-based configuration panel is very appealing.\nGoogle Nest WiFi Pro\n\nWhere to Buy:\n\n $199.99 $69.99 at Best Buy (beige)\n $199.99 $69.99 at Best Buy (white)\n $199.99 $69.99 at Best Buy (yellow)\n\nMy colleague Jennifer Pattison Tuohy praised the router upon its debut for its straightforward setup and easy configuration, which is done via the Google Home app. Despite the ease of use, it’s still capable of broadcasting up to 2,400Mbps on both 5GHz and 6GHz channels, as well as 600Mbps on 2.4GHz, with two gigabit ethernet ports on each station. It supports both Thread and Matter for easy integration with your existing smart home systems, and there are no subscription fees to access its full set of features.\nWhile Google claims a single unit can cover up to 2,200 square feet, we found three base stations were a better fit for a split-level house that size, especially one with a lot of smart devices. They look nice either way, eschewing the sharp lines and dramatic antennas of modern routers for a sleek, glossy cylinder that will look at home next to lamps and plants.\nRead our full Nest WiFi Pro review.",
+          "isoDate": "2026-12-03T21:28:07.000Z"
         }
       ]
     },
@@ -72,64 +72,64 @@
       "maxItems": 10,
       "items": [
         {
-          "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-          "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-          "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
-          "isoDate": "2026-12-03T05:05:00.000Z"
+          "title": "ERROR cargando feed",
+          "link": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+          "summary": "Unexpected close tag\nLine: 5\nColumn: 7\nChar: >",
+          "isoDate": "2026-12-04T07:32:18.695Z"
         },
         {
-          "title": "America’s First Homestead Claim",
-          "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-          "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-          "isoDate": "2026-12-03T05:01:00.000Z"
+          "title": "A rare runaway pulsar hurtles away from home ",
+          "link": "https://www.nature.com/articles/d41586-026-03915-1",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1\nA supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+          "isoDate": "2026-12-04T00:00:00.000Z"
         },
         {
-          "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth ",
-          "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-          "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from […]",
-          "isoDate": "2026-12-02T20:22:56.000Z"
+          "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "Approach Above Africa",
-          "link": "https://www.nasa.gov/image-article/approach-above-africa/",
-          "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-          "isoDate": "2026-12-02T18:18:09.000Z"
+          "title": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aee5904?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-          "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-          "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
-          "isoDate": "2026-12-02T17:55:37.000Z"
+          "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aee8374?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-          "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-          "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
-          "isoDate": "2026-12-02T17:04:56.000Z"
+          "title": "Electronic DNA functions in electrochemical transistors",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aef6372?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-          "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-          "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
-          "isoDate": "2026-12-02T05:05:00.000Z"
+          "title": "A corticostriatal circuit updates subjective beliefs about latent task states",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "Shades of Autumn and Winter in Japan",
-          "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-          "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-          "isoDate": "2026-12-02T05:01:00.000Z"
+          "title": "Erratum for the Research Article “Ultralow chromium doping enables all-PbSe thermoelectric cooling”",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aeo2658?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "Cracked: researchers solve the paradox of eggshells’ strength",
-          "link": "https://www.nature.com/articles/d41586-026-03931-1",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1\nA new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
-          "isoDate": "2026-12-02T00:00:00.000Z"
+          "title": "From continental exploration to global prediction: Why the future of Antarctic science relies on sustained observations and international collaboration",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aen4327?af=R",
+          "summary": "Science, Volume 394, Issue 6828, December 2026.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
-          "link": "https://www.nature.com/articles/d41586-026-03903-5",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5\nBirds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
-          "isoDate": "2026-12-02T00:00:00.000Z"
+          "title": "Science must resist casting the public as passive",
+          "link": "https://www.science.org/doi/abs/10.1126/science.aem2610?af=R",
+          "summary": "Science, Volume 394, Issue 6828, Page 1067-1068, December 2026.",
+          "isoDate": "2026-12-03T07:00:04.000Z"
         }
       ]
     },
@@ -141,13 +141,49 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-03T06:19:05.527Z"
+          "isoDate": "2026-12-04T07:32:19.937Z"
         },
         {
-          "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+          "isoDate": "2026-12-04T07:16:32.000Z"
+        },
+        {
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+          "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+          "isoDate": "2026-12-04T05:45:05.000Z"
+        },
+        {
+          "title": "Why people see totally different social media comments",
+          "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+          "isoDate": "2026-12-04T00:14:54.000Z"
+        },
+        {
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
           "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-          "isoDate": "2026-12-03T05:14:35.000Z"
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "isoDate": "2026-12-03T22:51:27.000Z"
+        },
+        {
+          "title": "China seeks to regulate relationships between humans and robots",
+          "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+          "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+          "isoDate": "2026-12-03T18:53:03.000Z"
+        },
+        {
+          "title": "What is the threat to online security and how worried should we be?",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+          "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+          "isoDate": "2026-12-03T17:33:59.000Z"
+        },
+        {
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+          "isoDate": "2026-12-03T14:55:41.000Z"
         },
         {
           "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
@@ -160,42 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
           "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
           "isoDate": "2026-12-03T00:31:07.000Z"
-        },
-        {
-          "title": "'It used to be against my morals': The young defence entrepreneurs",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-          "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-          "isoDate": "2026-12-03T00:08:05.000Z"
-        },
-        {
-          "title": "Canada warns some public websites may go offline after AI cyber threats",
-          "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-          "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-          "isoDate": "2026-12-02T17:43:28.000Z"
-        },
-        {
-          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-          "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-          "isoDate": "2026-12-02T16:12:07.000Z"
-        },
-        {
-          "title": "Universal Credit back online six days after cyber attack hit DWP",
-          "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-          "summary": "Millions of people lost access to online services following the cyber attack.",
-          "isoDate": "2026-12-02T13:10:16.000Z"
-        },
-        {
-          "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-          "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-          "isoDate": "2026-12-02T07:15:18.000Z"
-        },
-        {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-          "isoDate": "2026-12-02T04:40:45.000Z"
         }
       ]
     },
@@ -203,6 +203,36 @@
       "header": "160  INTELIGENCIA ARTIFICIAL",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Could AI be used to predict pregnancy complications?",
+          "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+          "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+          "isoDate": "2026-12-03T22:00:00.000Z"
+        },
+        {
+          "title": "Seeing the future with enterprise AI",
+          "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+          "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+          "isoDate": "2026-12-03T21:35:00.000Z"
+        },
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "isoDate": "2026-12-03T14:00:00.000Z"
+        },
+        {
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "isoDate": "2026-12-03T12:00:00.000Z"
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "isoDate": "2026-12-03T08:00:00.000Z"
+        },
         {
           "title": "The demand for frontier intelligence",
           "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -232,36 +262,6 @@
           "link": "https://openai.com/business/customer-stories/godaddy",
           "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
           "isoDate": "2026-12-02T00:00:00.000Z"
-        },
-        {
-          "title": "Momentic builds software tests that adapt as products change",
-          "link": "https://openai.com/business/customer-stories/momentic",
-          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-          "isoDate": "2026-12-02T00:00:00.000Z"
-        },
-        {
-          "title": "Bringing dots to more people in ChatGPT",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-          "isoDate": "2026-12-02T00:00:00.000Z"
-        },
-        {
-          "title": "Children, AI, and chatbots",
-          "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-          "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-          "isoDate": "2026-12-01T22:00:00.000Z"
-        },
-        {
-          "title": "A new form of memory helps robots learn complex skills",
-          "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-          "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-          "isoDate": "2026-12-01T21:35:00.000Z"
-        },
-        {
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-          "summary": "",
-          "isoDate": "2026-12-01T17:01:46.000Z"
         }
       ]
     },
@@ -273,13 +273,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-03T06:19:07.565Z"
+          "isoDate": "2026-12-04T07:32:21.996Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Invalid character in entity name\nLine: 58\nColumn: 58\nChar: =",
-          "isoDate": "2026-12-03T06:19:06.564Z"
+          "isoDate": "2026-12-04T07:32:20.987Z"
+        },
+        {
+          "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+          "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+          "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.\nDesigned for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions.\nThe program, a key IEEE Educational Activities initiative, grew significantly this year, expanding its hands-on programs to 1,003 aspiring engineers in the United States.\nThe IEEE TryEngineeing Summer Institute partnered with the National Student Leadership Conference this year, expanding to eight university campuses, introducing new academic tracks, and integrating core leadership development into its engineering curriculum.\n“The partnership with IEEE reflects a shared commitment to inspiring the next generation of engineers,” says Kristina Duffy Hochman, NSLC’s executive director. “By combining IEEE’s extraordinary technical expertise with NSLC’s experiential approach to learning, we’re creating exciting opportunities for students to explore engineering firsthand. Seeing hundreds of students benefit from this collaboration in our first summer together has been rewarding.”\nScaling impact across campuses\nLaunched in 2018 with about 80 students, the IEEE TryEngineering Summer Institute more than tripled its 2025 enrollment this year. The host campuses were Columbia, Duke, Georgia Tech, Rice, the University of California, Berkeley, the University of California, Los Angeles, the University of Michigan, and the University of Pennsylvania.\nMore than 540 students participated in the engineering track, and 14 received scholarships from IEEE with support from the IEEE Foundation.\nThe aerospace and biotechnology programs had 430 students, and 26 teens were awarded full scholarships to participate in Georgia Tech’s space grant program.\nIn the engineering session, students learned about solar and wind energy, breadboarding and programming an Arduino. Students also developed skills in soldering and CAD.\n  This team of students are designing and building aircraft and custom launchers.Ashlee McLean/NSLC\nBridging technical skills and leadership\nBy incorporating NSLC’s 30-year background in preuniversity leadership programming, the IEEE TryEngineering Summer Institute’s curriculum paired technical discovery with leadership modules, site visits, and career mentoring.\nStudents explored emerging technologies such as artificial intelligence and microcontrollers while examining ethical issues and navigating higher-education pathways.\nSeveral volunteers from IEEE’s technical societies connected with participants. IEEE Senior Member Tarek Lahdhiri visited the University of Michigan to speak with students about career opportunities. Lahdhiri is a global strategy leader at General Motors in Warren, Mich.\n“It was my pleasure interacting with such a talented generation,” he says. “The level of student engagement was impressive.”\nThe experience left a lasting impression on attendees.\nIt “allowed me to feel confident in my decision to pursue engineering,” one student said. “It helped me realize what I love about engineering.”\n“By combining IEEE’s extraordinary technical expertise with the National Student Leadership Conference’s experiential approach to learning, we’re creating exciting opportunities for students to explore engineering firsthand.” —NSLC Executive Director Kristina Duffy Hochman\nA participant at Duke said, “I know more about engineering careers now, and I am excited about it.”\nMary Ellen Randall, IEEE president and CEO, visited students at Duke.\n“Inspiring future engineers and technologists is both an IEEE priority and a personal passion of mine,” Randall says. “It was a pleasure to meet the students attending the IEEE TryEngineering Summer Institute.\n“Their enthusiasm for learning and creating solutions reminds us that technology is most powerful when guided by purpose and a commitment to serving others. I’m proud of this program and excited to see how these students will help shape the future.”\nSociety support and scholarship funding\nAccess to the program was bolstered by funding administered through the IEEE Educational Activities Scholarship Fund.\nFunding provided by the following IEEE technical societies made it possible for 40 scholarship recipients to attend this year’s Summer Institute:\n\nComputer Society\nEngineering Medicine and Biology Society\nIndustry Applications Society\nPhotonics Society\nPower & Energy Society\nSignal Processing Society\nSolid-State Circuits Society\n\nExpansion plans for next year \nThrough donor and society contributions, the program continues to broaden access for future innovators and reinforce IEEE’s commitment to preuniversity STEM education.\nBuilding on this year’s momentum, IEEE plans to broaden the program’s pipeline of participants next year by expanding offerings to middle school students, introducing them to core STEM concepts and hands-on engineering challenges.\nTo explore upcoming locations, review curriculum details, or sign up for program updates, visit the TryEngineering Summer Institute website.",
+          "isoDate": "2026-12-03T19:00:01.000Z"
         },
         {
           "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
@@ -290,7 +296,7 @@
         {
           "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
           "link": "https://spectrum.ieee.org/erector-set-inventor",
-          "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures.\n\nOver the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilbert U-238 Atomic Energy Lab included four small jars of uranium ore!\nRELATED: Fun—and Uranium—for the Whole Family in This 1950s Science Kit\n \nIn 1938, the company began selling model trains under the American Flyer brand. According to the Museum of American Heritage, by 1941 it was the largest toy manufacturer in the world. To diversify its product line, it also made small, non-toy appliances, such as the Polar Cub electric fan and Whirlbeater electric mixer.\nThe technology behind the Gilbert Electric Eye\nGilbert wasn’t just a toy magnate. He also loved magic. Indeed, before he became a businessman, he’d worked part-time as a magician while studying medicine at Yale. Graduating in 1909, he opted not to become a doctor and instead founded the Mysto Manufacturing Co. to sell magic sets. (The company was renamed the A.C. Gilbert Co. in 1916.)\nIn the 1930s, Gilbert returned to his magical roots with the Gilbert Electric Eye, marketing it as “the scientific sensation that mystifies everyone.” There was no sorcery involved, of course. The electric eye was a selenium photodetector; when used with some relays, it could control lights, doorbells, and model trains, all without touching them. Just wave a hand in front of the eye to interrupt the simple circuit and presto! the magic of electricity was demonstrated.\n  `The Gilbert Electric Eye featured a photodetector that could be used to control a simple circuit. Science History Institute\nI suspect Gilbert would have called his toy the Magic Eye, except that General Electric already had a line of photoelectric products by that name. Photoelectric cells were gaining traction in manufacturing, architecture, and security systems. In 1926, the Journal of the A.I.E.E. reported on a cigar-sorting machine that used a photoelectric detector to grade and sort cigars by color at a rate of 60 cigars per minute. The February 1931 issue of Popular Mechanics declared the photoelectric cell to be the “‘magic eye’ of science,” a boon to restaurant servers because it would open kitchen doors while their arms were laden with dishes.\nIn the opening scenes of the 1932 film Jewel Robbery, a character named Professor Bauman visits a jewelry store to demonstrate his wondrous new burglar alarm based on a photodetector—“the most perfect and unusual that has yet been designed by modern science.” But before the system can be tested, a staffer reveals that the shop has already been robbed.\nThe opening of the Gilbert Hall of Science\n  The Gilbert Hall of Science in New York City showcased the company’s toys. Bill Waterson/Alamy\n Gilbert had a mind for business and a flair for marketing, building his company from revenues of less than US $10,000 ($370,000 today) in its first year to $20 million ($252 million today) by 1953. On 17 September 1941, he opened the Gilbert Hall of Science at 5th Avenue and 25th Street in New York City and dedicated it to the “Boys of America.” (Sorry, girls. Gilbert was a product of his time.) Staff welcomed about 1,500 children on opening day.\nThe Hall of Science wasn’t a museum. It was an Art Deco emporium designed to show off the company’s products and entice children to beg their parents to buy the wonders on display. Small appliances were sold on the fourth floor, but to get there, parents would have had to drag their children past American Flyer model trains running through elaborate dioramas, Erector Set Ferris wheels, and all the wondrous science kits opened up to reveal their contents.\n  The A.C. Gilbert Co. was best known as the maker of the Erector Set. Alamy\nThe company opened satellite Halls of Science in Chicago, Miami, Washington, D.C., and New Haven, Conn., where A.C. Gilbert was headquartered. Department stores were also encouraged to install a mini Gilbert Hall of Science within their toy departments. A marketing booklet claimed “There’s Sales Magic to the Words ‘Gilbert Hall of Science’ ” (again with that word magic). For retailers who bought into the idea, Gilbert sold shelving units and display cabinets and suggested clever ways to exhibit the products.\nAlfred Gilbert was a Renaissance man\nOne of the hallmarks of Gilbert’s life is that he was interested in many different things, and he seemed to be willing to give each of them a try. Besides being a successful businessman, he was a prolific inventor, with more than 150 patents to his name. He’s on my growing list of people who trained in medicine but then decided to pursue engineering (or an engineering-adjacent field) instead; so far my list includes Luigi Galvani, Rune Elmqvist, and William Snow Harris. And, of course, he was a magician.\nBut the most unusual fact I discovered about Gilbert was this: He was a pioneering pole vaulter, two-time world record holder, and Olympic gold medalist.\n  Alfred Gilbert competed in the London Olympics in 1908 as a pole vaulter. He was forbidden from using his flexible bamboo pole in the competition but won a gold medal nonetheless.Left: Eli Whitney Museum & Workshop; Right: S&G/PA Images/Getty Images\nWhen Gilbert took up pole vaulting, many competitors used poles made of a hardwood like ash or hickory with a 15-centimeter spike on the end. Gilbert favored a more flexible bamboo pole and considered the spike dangerous. Instead, he dug a small hole in the ground in which to plant his pole, effectively inventing the pole vault box. But when he competed in the 1908 London Olympics, officials balked at his equipment and forced him to use a traditional pole without the hole. Gilbert still managed to clear 3.7 meters (12 feet, 2 inches) in the final to win the gold.\nAs a university professor, I often find myself reassuring students that the courses they choose or the major they pursue need not define the rest of their lives. Alfred Gilbert is a wonderful reminder that you can embrace many different aspects of your personality to great success. And it never hurts to sprinkle in some magic.\nPart of a continuing series looking at historical artifacts that embrace the boundless potential of technology.\nAn abridged version of this article appears in the December 2026 print issue as “The Mystery of Electricity Is Revealed.”\nReferences\n\nThe Eli Whitney Museum in Hamden, Conn., has a large collection of materials related to the A.C. Gilbert Co., including digital copies of the company’s catalogs from 1937 to 1955 and the Jantzer Archive of scrapbooks from the company’s last few years. An archived version of the museum’s website hosts Steven D. Goldberg’s excellent article “A.C. Gilbert: The Demise of the A.C. Gilbert Company.”\nDale Smith maintains the American Flyer Displays & History website. Although primarily focused on Gilbert’s model trains, it also has tons of photographs featuring the Gilbert Halls of Science, promotional displays, and other facets of the A.C. Gilbert Co.\nIf you’re looking for a holiday film with an engineering subplot, The Man Who Saved Christmas is based on A.C. Gilbert and his company’s toy manufacturing during World War I. At the time, the U.S. government was looking into requiring toymakers to shift to military production; a campaign to encourage Americans to “buy bonds, not toys” was also in the works. Gilbert successfully lobbied against the moves. The movie is not a documentary, though, and it takes some liberties with the historical record.",
+          "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures.\n\nOver the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilbert U-238 Atomic Energy Lab included four small jars of uranium ore!\nRELATED: Fun—and Uranium—for the Whole Family in This 1950s Science Kit\n \nIn 1938, the company began selling model trains under the American Flyer brand. According to the Museum of American Heritage, by 1941 it was the largest toy manufacturer in the world. To diversify its product line, it also made small, non-toy appliances, such as the Polar Cub electric fan and Whirlbeater electric mixer.\nThe technology behind the Gilbert Electric Eye\nGilbert wasn’t just a toy magnate. He also loved magic. Indeed, before he became a businessman, he’d worked part-time as a magician while studying medicine at Yale. Graduating in 1909, he opted not to become a doctor and instead founded the Mysto Manufacturing Co. to sell magic sets. (The company was renamed the A.C. Gilbert Co. in 1916.)\nIn the 1930s, Gilbert returned to his magical roots with the Gilbert Electric Eye, marketing it as “the scientific sensation that mystifies everyone.” There was no sorcery involved, of course. The electric eye was a selenium photodetector; when used with some relays, it could control lights, doorbells, and model trains, all without touching them. Just wave a hand in front of the eye to interrupt the simple circuit and presto! the magic of electricity was demonstrated.\n  The Gilbert Electric Eye featured a photodetector that could be used to control a simple circuit. Science History Institute\nI suspect Gilbert would have called his toy the Magic Eye, except that General Electric already had a line of photoelectric products by that name. Photoelectric cells were gaining traction in manufacturing, architecture, and security systems. In 1926, the Journal of the A.I.E.E. reported on a cigar-sorting machine that used a photoelectric detector to grade and sort cigars by color at a rate of 60 cigars per minute. The February 1931 issue of Popular Mechanics declared the photoelectric cell to be the “‘magic eye’ of science,” a boon to restaurant servers because it would open kitchen doors while their arms were laden with dishes.\nIn the opening scenes of the 1932 film Jewel Robbery, a character named Professor Bauman visits a jewelry store to demonstrate his wondrous new burglar alarm based on a photodetector—“the most perfect and unusual that has yet been designed by modern science.” But before the system can be tested, a staffer reveals that the shop has already been robbed.\nThe opening of the Gilbert Hall of Science\n  The Gilbert Hall of Science in New York City showcased the company’s toys. Bill Waterson/Alamy\n Gilbert had a mind for business and a flair for marketing, building his company from revenues of less than US $10,000 ($370,000 today) in its first year to $20 million ($252 million today) by 1953. On 17 September 1941, he opened the Gilbert Hall of Science at 5th Avenue and 25th Street in New York City and dedicated it to the “Boys of America.” (Sorry, girls. Gilbert was a product of his time.) Staff welcomed about 1,500 children on opening day.\nThe Hall of Science wasn’t a museum. It was an Art Deco emporium designed to show off the company’s products and entice children to beg their parents to buy the wonders on display. Small appliances were sold on the fourth floor, but to get there, parents would have had to drag their children past American Flyer model trains running through elaborate dioramas, Erector Set Ferris wheels, and all the wondrous science kits opened up to reveal their contents.\n  The A.C. Gilbert Co. was best known as the maker of the Erector Set. Alamy\nThe company opened satellite Halls of Science in Chicago, Miami, Washington, D.C., and New Haven, Conn., where A.C. Gilbert was headquartered. Department stores were also encouraged to install a mini Gilbert Hall of Science within their toy departments. A marketing booklet claimed “There’s Sales Magic to the Words ‘Gilbert Hall of Science’ ” (again with that word magic). For retailers who bought into the idea, Gilbert sold shelving units and display cabinets and suggested clever ways to exhibit the products.\nAlfred Gilbert was a Renaissance man\nOne of the hallmarks of Gilbert’s life is that he was interested in many different things, and he seemed to be willing to give each of them a try. Besides being a successful businessman, he was a prolific inventor, with more than 150 patents to his name. He’s on my growing list of people who trained in medicine but then decided to pursue engineering (or an engineering-adjacent field) instead; so far my list includes Luigi Galvani, Rune Elmqvist, and William Snow Harris. And, of course, he was a magician.\nBut the most unusual fact I discovered about Gilbert was this: He was a pioneering pole vaulter, two-time world record holder, and Olympic gold medalist.\n  Alfred Gilbert competed in the London Olympics in 1908 as a pole vaulter. He was forbidden from using his flexible bamboo pole in the competition but won a gold medal nonetheless.Left: Eli Whitney Museum & Workshop; Right: S&G/PA Images/Getty Images\nWhen Gilbert took up pole vaulting, many competitors used poles made of a hardwood like ash or hickory with a 15-centimeter spike on the end. Gilbert favored a more flexible bamboo pole and considered the spike dangerous. Instead, he dug a small hole in the ground in which to plant his pole, effectively inventing the pole vault box. But when he competed in the 1908 London Olympics, officials balked at his equipment and forced him to use a traditional pole without the hole. Gilbert still managed to clear 3.7 meters (12 feet, 2 inches) in the final to win the gold.\nAs a university professor, I often find myself reassuring students that the courses they choose or the major they pursue need not define the rest of their lives. Alfred Gilbert is a wonderful reminder that you can embrace many different aspects of your personality to great success. And it never hurts to sprinkle in some magic.\nPart of a continuing series looking at historical artifacts that embrace the boundless potential of technology.\nAn abridged version of this article appears in the December 2026 print issue as “The Mystery of Electricity Is Revealed.”\nReferences\n\nThe Eli Whitney Museum in Hamden, Conn., has a large collection of materials related to the A.C. Gilbert Co., including digital copies of the company’s catalogs from 1937 to 1955 and the Jantzer Archive of scrapbooks from the company’s last few years. An archived version of the museum’s website hosts Steven D. Goldberg’s excellent article “A.C. Gilbert: The Demise of the A.C. Gilbert Company.”\nDale Smith maintains the American Flyer Displays & History website. Although primarily focused on Gilbert’s model trains, it also has tons of photographs featuring the Gilbert Halls of Science, promotional displays, and other facets of the A.C. Gilbert Co.\nIf you’re looking for a holiday film with an engineering subplot, The Man Who Saved Christmas is based on A.C. Gilbert and his company’s toy manufacturing during World War I. At the time, the U.S. government was looking into requiring toymakers to shift to military production; a campaign to encourage Americans to “buy bonds, not toys” was also in the works. Gilbert successfully lobbied against the moves. The movie is not a documentary, though, and it takes some liberties with the historical record.",
           "isoDate": "2026-12-01T15:00:01.000Z"
         },
         {
@@ -310,12 +316,6 @@
           "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
           "summary": "I. \nOdysseus asks the oracle:\nShortest route to Ithaca?\nAvoid Cyclops.\nAvoid Sirens.\nPrefer ferries with Wi-Fi.\nThe oracle thinks for three seconds:\nRecalculating...\nThinking...\nWould you like a more scenic route?\nII. \nOdysseus tries again:\nTell me what lies beyond the known world.\nThe oracle offers twelve sources,\nthree maps, two warnings,\nand one confident island\nthat has never existed.\nOdysseus mutters to himself:\nOh Muse, yet again\nthe oracle is hallucinating...\nThe oracle continues:\nLook, I know a special place on Kefalonia,\nand a few tricks to get you back home.\nWould you like me to continue?\nIII. \nSo Odysseus asks his final question:\nIf I can know everything,\nwhy do I still need to go?\nWhat is the worth of knowledge\nthat has never crossed the salt sea?\nThe oracle pauses.\nA cursor blinks.\nNo answer.\nStill polytropos, Odysseus sets out to sea and shouts:\nWho, then, is navigating whom?",
           "isoDate": "2026-11-28T14:00:01.000Z"
-        },
-        {
-          "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-          "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-          "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.\nAt the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context.\nDinesh Rai\n\nEmployer: \nBoston Children’s Hospital\nOccupation: \nClinical AI Engineer\nEducation: \nBachelor’s degree in supply-chain management and marketing sciences, Rutgers Business School; Doctor of Medicine, Albert Einstein College of Medicine\nIt was an unusual role for a hospital, but Rai had an unusual résumé. While he was trained as an emergency physician, he had also taught himself to code just before entering medical school. After completing a fellowship in clinical informatics—which focuses on the intersection of clinical practice and IT systems—he moved into health technology. \nBoston Children’s brought him on board in August 2023. Three years later, Rai still works there. Prompt engineering, however, has become a much less important part of the job.\nWhen he joined, the expectation was that prompting would become a job in itself. “Knowing how to prompt AI properly was going to be the job function of the future,” says John Brownstein, chief innovation officer at Boston Children’s.\nEarly on, the hospital needed internal expertise about how to begin using AI, Brownstein says. Now, better models have made elaborate prompting less important, so the harder work is building AI into actual health care systems—and determining whether its answers can be trusted. Brownstein says the questions they focus on these days have shifted: “How do you embed these tools in your day-to-day operations? How do you build agents to manage literally everything that you do?”\nFor Rai, that has meant embracing a job broader than the role that brought him to Boston. “I’m more like a clinical AI engineer now,” he says.\nBetween medicine and engineering\nRai originally studied business as an undergraduate and began teaching himself to code in 2014 (the same year he entered medical school), as neural networks and image recognition were starting to attract wider attention. He kept building software while training as a doctor. In medical school, for instance, he created a platform called Academius for students to track residency interviews and assemble their rank lists.\nFor Rai, the appeal of coding was its scale. In emergency medicine, he could make a direct difference for the individual patient in front of him. Software offered the possibility of building something that thousands of clinicians might use for many more patients.\nHis 2021–22 informatics fellowship made the possibility of doing that full-time feel real. In 2022, Rai took a job at Pieces, a health care AI company, where he led work to bring LLM-based medical summarization into clinical use.\nThat meant taking a break from practicing medicine altogether. “Stepping away was definitely a hard decision,” Rai says. But he wanted to give the technology work his full attention. He has since reactivated his medical license and hopes to return to clinical practice in some capacity within the next year.\nAt Boston Children’s, roughly half his day now looks like an engineer’s: working with developers, writing code, and advancing projects from the technical side. The other half is spent with clinicians, figuring out what they actually need. That combination has become the point of the job. \nUncovering “clinical doppelgangers”\nOne project, called clinical doppelgangers, is designed to help doctors treating complicated patients find similar cases buried in the hospital’s historical data. Medical guidelines are generally based on large populations, but at a hospital that handles rare and complex diseases, an individual child may not fit neatly into the populations represented in published studies.\nThe system is being developed to let clinicians identify previous patients with relevant similarities, examine their trajectories, and see how different interventions turned out. It is not meant to replace randomized clinical trials. Instead, it could provide another source of evidence when a physician is facing a case for which the published literature offers little guidance.\nProjects like that require more than knowing how to ask an LLM the right question. They require understanding what hospital data means, how a clinician will use an answer, and how an AI system can go wrong.\nRai recently encountered some of those challenges while working on another project with a clinical team and a development team. They were deciding how much of a patient’s medical record to give an AI model when asking it to identify findings relevant to a particular clinical outcome.\nBetter models have made elaborate prompting less important, so the harder work is building AI into actual health care systems.\nBoth groups initially favored giving the model access to more information, but for different reasons. The developers assumed any data point could be useful. The clinicians assumed the model would recognize irrelevant findings and ignore them.\nRai saw a problem with both assumptions. Clinically, an abnormal lab result or vital sign is not necessarily relevant to the question being asked. And from a technical perspective, an LLM cannot be counted on to recognize that irrelevance. If the system asks the model whether a given abnormality matters, it may construct a plausible explanation for why it does, even when the record does not support the connection.\n“That’s where the dual perspective has been valuable,” Rai says, “not just translating between teams, but recognizing when an approach that looks reasonable from either perspective rests on assumptions we shouldn’t make.”\nAfter the prompt\nIn medicine, the challenges surrounding the prompt are now more important than polishing the prompt itself. Is the model’s output consistent with the underlying data? How should its results be evaluated? Will the clinician using it be able to recognize a mistake?\nThat also means listening to clinicians’ experience. For the platform Rai’s team built to draft clinical notes, the clinicians who would go on to use the tool reviewed a batch of generated notes before anything was finalized. Someone who had cared for a complicated patient in the cardiac intensive care unit for weeks would catch an error far more easily than someone skimming the chart afterward, Rai says.\nAlthough AI adoption in medicine is surging, some health care professionals still have concerns about its use. “I think some skepticism is healthy, and we don’t try to talk people out of it,” he says. The team told clinicians up front that it was a generative AI tool meant to support their judgment, not replace their own review of the chart. “People trust it more when they’ve seen its mistakes than when we just tell them it’s good.”\nAn evolving career\nThe evolution of Rai’s role reflects how quickly AI-focused jobs can change, so Rai is wary of telling people interested in careers like his to master any particular tool. For people who want hands-on engineering jobs, fundamental programming skills still matter. Some understanding of machine learning is useful, as is experience building and testing systems. But not every clinician who wants to work with AI needs to become a database architect or take a deep dive into algorithms.\nWhat Rai considers indispensable is domain knowledge. In the medical field, that means understanding how health care workflows operate, how electronic health record data is created, what that data actually represents, and where care breaks down.\nThat may be the more durable lesson from a career that briefly carried one of AI’s buzziest job titles. \n“The value isn’t just knowing how to get an answer from a model,” Rai says. “It’s knowing what context it needs and whether that context supports the answer we’re asking it to give.”",
-          "isoDate": "2026-11-27T14:00:01.000Z"
         }
       ]
     },
@@ -325,6 +325,16 @@
       "items": [
         {
           "title": "RESULTADOS (ÚLTIMOS)",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "BAR  2-1  ATL",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "REA  0-4  REA",
           "link": "",
           "summary": ""
         },
@@ -365,16 +375,6 @@
         },
         {
           "title": "MÁL  3-4  ATH",
-          "link": "",
-          "summary": ""
-        },
-        {
-          "title": "REA  0-1  RAY",
-          "link": "",
-          "summary": ""
-        },
-        {
-          "title": "LEV  1-3  SAN",
           "link": "",
           "summary": ""
         },
