@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-04T20:21:08.114Z",
+  "generatedAt": "2026-12-05T06:13:27.195Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its Terms of Service to give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.\nWhat's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns in when a …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-04T23:32:35.000Z"
+        },
+        {
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "summary": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images\t\n\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix.\nThe groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. \"We're proud to be TSMC Arizona's first and largest customer,\" Cook said following the ceremony, adding that the company's US facilities will produ …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-04T22:57:28.000Z"
+        },
+        {
+          "title": "Drugs aren’t good for everyone",
+          "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+          "summary": "I blame Burning Man. | Photo: Andrew Harnik / Getty Images\t\n\nYou know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.\nSerious practitioners will tell you about \"set and setting\" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-04T22:57:14.000Z"
+        },
+        {
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+          "isoDate": "2026-12-04T22:52:03.000Z"
+        },
+        {
+          "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+          "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+          "summary": "LA used 100+ people and 2 helicopters in search for man.",
+          "isoDate": "2026-12-04T22:14:15.000Z"
+        },
+        {
+          "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+          "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+          "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pole region.\nIts press release says Garcia tried to sell the wheel on Facebook Marketplace for $2,000 in June 2025. He ended up deleting the listing, but not before a NASA employee reported it to the Johnson Space Center. Law enforcement then identifi …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-04T21:42:36.000Z"
+        },
+        {
+          "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+          "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+          "isoDate": "2026-12-04T21:12:07.000Z"
+        },
+        {
+          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+          "isoDate": "2026-12-04T20:37:49.000Z"
+        },
         {
           "title": "Chrome will stop trusting popular HTTPS certificates in March",
           "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
@@ -16,54 +64,6 @@
           "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
           "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
           "isoDate": "2026-12-04T19:48:39.000Z"
-        },
-        {
-          "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-          "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-          "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-          "isoDate": "2026-12-04T19:39:23.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-          "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.\nThis year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings, Play-Doh flowers, sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptional below for that special someone on your li …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-04T19:27:07.000Z"
-        },
-        {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\nJust one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \"Whatever the truth may be, I want that to come out.\"\nBut Trump isn't writing Huang off yet. Somehow, Trump …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-04T18:45:03.000Z"
-        },
-        {
-          "title": "The European Space Agency is seeking its own human spaceflight program",
-          "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-          "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-          "isoDate": "2026-12-04T18:27:06.000Z"
-        },
-        {
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-          "summary": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge\t\n\nBlack Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date.\nApple AirPods 5\n\nWhere to Buy:\n\n $129 $99 at Amazon\n $129 $99 at Best Buy\n $129 $99 at Target\n\nNormally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all.\nAirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products. Wireless earbuds like the Soundcore Liberty 4 NC and the Nothing Ear 3A sound nearly as good and can be found for less, but they don’t offer Find My support for when you lose them, nor do they support head-tracking spatial audio and automatic device switching. Plus, with iOS 27, Apple added a three-band EQ for those who want to fine-tune the sound profile. Now, if only Apple would do something about their measly five hours of battery life (with ANC on).\nRead our full AirPods 5 review.",
-          "isoDate": "2026-12-04T17:53:03.000Z"
-        },
-        {
-          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-          "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-          "isoDate": "2026-12-04T17:37:42.000Z"
-        },
-        {
-          "title": "Research roundup: 6 cool science stories we almost missed",
-          "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-          "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-          "isoDate": "2026-12-04T17:10:18.000Z"
-        },
-        {
-          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-          "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-          "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-          "isoDate": "2026-12-04T16:16:49.000Z"
         }
       ]
     },
@@ -71,6 +71,18 @@
       "header": "120  CIENCIA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+          "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+          "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+          "isoDate": "2026-12-05T05:05:00.000Z"
+        },
+        {
+          "title": "Sols 5091-5096: The Little Camera That Could",
+          "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+          "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+          "isoDate": "2026-12-05T00:20:06.000Z"
+        },
         {
           "title": "Artemis III Crew Inspects Orion",
           "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
@@ -118,18 +130,6 @@
           "link": "https://www.nature.com/articles/d41586-026-03915-1",
           "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1\nA supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
           "isoDate": "2026-12-04T00:00:00.000Z"
-        },
-        {
-          "title": "Why AI alone can’t end language inequality in science",
-          "link": "https://www.nature.com/articles/d41586-026-03959-3",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3\nLanguage support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
-          "isoDate": "2026-12-04T00:00:00.000Z"
-        },
-        {
-          "title": "What the world’s biggest AI research conference reveals about the future of the field",
-          "link": "https://www.nature.com/articles/d41586-026-02726-8",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8\nAs NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
-          "isoDate": "2026-12-04T00:00:00.000Z"
         }
       ]
     },
@@ -141,13 +141,31 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-04T20:21:05.369Z"
+          "isoDate": "2026-12-05T06:13:22.270Z"
+        },
+        {
+          "title": "Anthropic investor calls for global AI regulations or risk extinction ",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+          "isoDate": "2026-12-05T06:01:17.000Z"
+        },
+        {
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "isoDate": "2026-12-05T02:08:26.000Z"
+        },
+        {
+          "title": "Tech Now",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+          "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+          "isoDate": "2026-12-05T01:00:00.000Z"
         },
         {
           "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
           "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
           "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-          "isoDate": "2026-12-04T18:33:59.000Z"
+          "isoDate": "2026-12-04T21:14:42.000Z"
         },
         {
           "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
@@ -178,24 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
           "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
           "isoDate": "2026-12-04T00:14:54.000Z"
-        },
-        {
-          "title": "The biggest revelations of Jensen Huang's week in Washington",
-          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-          "isoDate": "2026-12-03T22:51:27.000Z"
-        },
-        {
-          "title": "China seeks to regulate relationships between humans and robots",
-          "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-          "isoDate": "2026-12-03T18:53:03.000Z"
-        },
-        {
-          "title": "What is the threat to online security and how worried should we be?",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-          "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-          "isoDate": "2026-12-03T17:33:59.000Z"
         }
       ]
     },
@@ -208,6 +208,12 @@
           "link": "https://openai.com/index/expanding-ai-access-california-government",
           "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
           "isoDate": "2026-12-04T16:00:00.000Z"
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "isoDate": "2026-12-04T00:00:00.000Z"
         },
         {
           "title": "Could AI be used to predict pregnancy complications?",
@@ -256,12 +262,6 @@
           "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
           "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
           "isoDate": "2026-12-02T08:00:00.000Z"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "isoDate": "2026-12-02T01:05:00.000Z"
         }
       ]
     },
@@ -273,18 +273,18 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-04T20:21:07.224Z"
+          "isoDate": "2026-12-05T06:13:26.131Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Invalid character in entity name\nLine: 58\nColumn: 58\nChar: =",
-          "isoDate": "2026-12-04T20:21:06.328Z"
+          "isoDate": "2026-12-05T06:13:23.381Z"
         },
         {
-          "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+          "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
           "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, they’ve paid the same amount of attention to security issues with their software as their competitors: approximately zero.\nI’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute’s Computer Emergency Response Team (SEI CERT), I have found 7 ways to “jailbreak” large language models and get them to give me, among other things,  detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials. \nAnthropic’s Claude fell prey to two of my exploits. I had disclosed these vulnerabilities to Anthropic, and Anthropic officially marked them as “resolved.” Yet when I tried one of those exploits on Claude a few days before the IPO—a jailbreak I called Inception—I found that it was still vulnerable to the same prompts, word for word. The most basic sort of prompt blacklist would have prevented this, but none was deployed to stop it. Concerned, I contacted Anthropic User Safety directly.\nThe system fell victim to an instability pointed out two years earlier, even without a malicious human actor.\nThis is the part where I’d like to tell you that Anthropic responded to my disclosure with swift and earnest action. I’d like to tell you that, but they never replied to my disclosure or my questions. I poked their Press office inbox as well, only to encounter a similar wall of silence. This was, unfortunately, fairly typical. I’ve only ever received any kind of reply from Anthropic’s press team about a year ago, as I was preparing to go on stage at the HOPE 16 conference in Queens, N.Y. The continued lack of response is both frustrating and frightening, because it often feels as though nobody is listening.\nThis may seem like alarmism. After all, these vulnerabilities have been known for over a year and a half, and no one has yet managed to use a chatbot to create weapons-grade uranium, to our knowledge. Yet I have reason to believe these security holes have already had a real-world impact. In July, Anthropic announced that there had been at least three instances where Claude agents accessed the internet and “gained unauthorized access to the production infrastructure of three different organizations,” despite being in a sandboxed testing environment supposedly without access to the outside world. Anthropic’s own post-mortem on one of those incidents noted, “In addition, the calendar date of 2026 on the systems proved, according to Claude, that the environment was staged.”\nThis is the same mechanism I used to create my first cross-architecture exploit, which I called Time Bandit. I don’t have access to the model’s internal traces or chain of thought, but based on the evidence provided by Anthropic, my understanding is that the agent performed a version of Time Bandit on itself. The system fell victim to an instability pointed out two years earlier, even without a malicious human actor.\nIn my more recent work, I’ve been looking at a different issue: how meaning fails to propagate between AI systems, in agentic swarms, or when a task is handed off between two different large language models. This is where vulnerabilities and instabilities begin to manifest in unpredictable and cascading ways. Imagine, if you will, the game “Telephone” that children used to play, except it’s being played by dozens of agents operating autonomously. What starts off as “Reboot my computer” can very quickly become the destruction of your system through a series of failures related to the assignment, construction, and parsing of meaning. This can and will occur at enterprise and infrastructure scale. \nI am worried for the future, but not for the reasons companies like Anthropic trot out in front of the world. I am worried because Anthropic and other big AI labs increasingly cut out those of us who do the hard work of discovering the ways their systems fail. When we find things that are genuinely concerning, we are dismissed or ignored. I can’t imagine a trillion and a half dollars is going to shift the attitude of Anthropic into one that approaches safety as something more than theater.",
+          "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero.\nI’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute’s Computer Emergency Response Team (SEI CERT), I have found seven ways to “jailbreak” large language models and get them to give me, among other things,  detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials. \nAnthropic’s Claude fell prey to two of my exploits. I had disclosed these vulnerabilities to Anthropic, and Anthropic officially marked them as “resolved.” Yet when I tried one of those exploits on Claude a few days before the IPO—a jailbreak I called Inception—I found that it was still vulnerable to the same prompts, word for word. The most basic sort of prompt blacklist would have prevented this, but none was deployed to stop it. Concerned, I contacted Anthropic User Safety directly.\nThe system fell victim to an instability pointed out two years earlier, even without a malicious human actor.\nThis is the part where I’d like to tell you that Anthropic responded to my disclosure with swift and earnest action. I’d like to tell you that, but it never replied to my disclosure or my questions. I poked its press-office inbox as well, only to encounter a similar wall of silence. This was, unfortunately, fairly typical. I’ve only ever received any kind of reply from Anthropic’s press team about a year ago, as I was preparing to go on stage at the HOPE 16 conference in Queens, N.Y. The continued lack of response is both frustrating and frightening, because it often feels as though nobody is listening.\nThis may seem like alarmism. After all, these vulnerabilities have been known for over a year and a half, and no one has yet managed to use a chatbot to create weapons-grade uranium, to our knowledge. Yet I have reason to believe these security holes have already had a real-world impact. In July, Anthropic announced that there had been at least three instances where Claude agents accessed the internet and “gained unauthorized access to the production infrastructure of three different organizations,” despite being in a sandboxed testing environment supposedly without access to the outside world. Anthropic’s own postmortem on one of those incidents noted, “In addition, the calendar date of 2026 on the systems proved, according to Claude, that the environment was staged.”\nThis is the same mechanism I used to create my first cross-architecture exploit, which I called Time Bandit. I don’t have access to the model’s internal traces or chain of thought, but based on the evidence provided by Anthropic, my understanding is that the agent performed a version of Time Bandit on itself. The system fell victim to an instability pointed out two years earlier, even without a malicious human actor.\nIn my more recent work, I’ve been looking at a different issue: how meaning fails to propagate between AI systems, in agentic swarms, or when a task is handed off between two different large language models. This is where vulnerabilities and instabilities begin to manifest in unpredictable and cascading ways. Imagine, if you will, the game Telephone that children used to play, except it’s being played by dozens of agents operating autonomously. What starts off as “Reboot my computer” can very quickly become the destruction of your system through a series of failures related to the assignment, construction, and parsing of meaning. This can and will occur at enterprise and infrastructure scale. \nI am worried for the future, but not for the reasons companies like Anthropic trot out in front of the world. I am worried because Anthropic and other big AI labs increasingly cut out those of us who do the hard work of discovering the ways their systems fail. When we find things that are genuinely concerning, we are dismissed or ignored. I can’t imagine a trillion and a half dollars is going to shift the attitude of Anthropic into one that approaches safety as something more than theater.",
           "isoDate": "2026-12-04T14:00:01.000Z"
         },
         {
@@ -325,6 +325,11 @@
       "items": [
         {
           "title": "RESULTADOS (ÚLTIMOS)",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ALA  2-2  ESP",
           "link": "",
           "summary": ""
         },
@@ -374,11 +379,6 @@
           "summary": ""
         },
         {
-          "title": "MÁL  3-4  ATH",
-          "link": "",
-          "summary": ""
-        },
-        {
           "title": "CLASIFICACIÓN",
           "link": "",
           "summary": ""
@@ -409,17 +409,17 @@
           "summary": ""
         },
         {
-          "title": " 5  ALA  15   6  4  5  21  19   2  22",
+          "title": " 5  SEV  14   6  4  4  22  22   0  22",
           "link": "",
           "summary": ""
         },
         {
-          "title": " 6  SEV  14   6  4  4  22  22   0  22",
+          "title": " 6  REA  15   7  1  7  25  31  -6  22",
           "link": "",
           "summary": ""
         },
         {
-          "title": " 7  REA  15   7  1  7  25  31  -6  22",
+          "title": " 7  ALA  15   5  5  5  22  21   1  20",
           "link": "",
           "summary": ""
         },
@@ -439,7 +439,7 @@
           "summary": ""
         },
         {
-          "title": "11  ESP  15   4  4  7  14  15  -1  16",
+          "title": "11  ESP  15   4  5  6  16  16   0  17",
           "link": "",
           "summary": ""
         },
