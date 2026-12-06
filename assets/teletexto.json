@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-05T19:54:45.431Z",
+  "generatedAt": "2026-12-06T05:58:03.157Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.\nAccording to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee. Artists began canceling appearances almost immediate …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-05T22:46:47.000Z"
+        },
+        {
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+          "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but that wasn't enough to save it, and after two years it was forced to shut down. \nAt the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun. \nThe …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-05T20:55:57.000Z"
+        },
+        {
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a shockwave announcing your presence, and powerful new weapons will become available.\nIt's a significant shakeup to Epic's battle royale hit, which Epic is trying to keep fresh as the game approaches its 10-year anniversary in 2027. Epic isn't afraid to drastically change Fortnite, which is part of why it has remained popular after nearly a decade. But …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-05T20:33:04.000Z"
+        },
+        {
+          "title": "US official: China tested a new kind of space weapon nobody else has",
+          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "summary": "\"China appears to have done something the United States has not done.\"",
+          "isoDate": "2026-12-05T20:24:32.000Z"
+        },
         {
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
@@ -40,30 +64,6 @@
           "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
           "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade Runner 2099, watching Blade Runner 2099 and a bunch of old Bond movies during late-night baby feedings, using Claude Code to finally hack Workflowy into my perfect outlining app, playing Little Wordy every morning, reading a fascinating history of the telephone, fighting with John Gruber about social media on The Talk Show, finally  …\nRead the full story at The Verge.",
           "isoDate": "2026-12-05T13:00:00.000Z"
-        },
-        {
-          "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-          "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-          "isoDate": "2026-12-05T12:00:40.000Z"
-        },
-        {
-          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-          "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.\nWhat's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-04T23:32:35.000Z"
-        },
-        {
-          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-          "summary": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images\t\n\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix.\nThe groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. \"We're proud to be TSMC Arizona's first and largest customer,\" Cook said following the ceremony, adding that the company's US facilities will produ …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-04T22:57:28.000Z"
-        },
-        {
-          "title": "Drugs aren’t good for everyone",
-          "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-          "summary": "I blame Burning Man. | Photo: Andrew Harnik / Getty Images\t\n\nYou know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.\nSerious practitioners will tell you about \"set and setting\" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-04T22:57:14.000Z"
         }
       ]
     },
@@ -141,7 +141,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-05T19:54:40.372Z"
+          "isoDate": "2026-12-06T05:57:59.869Z"
+        },
+        {
+          "title": "Hits, misses and hidden gems - the games that made 2026",
+          "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+          "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+          "isoDate": "2026-12-06T00:37:46.000Z"
+        },
+        {
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+          "isoDate": "2026-12-05T20:56:26.000Z"
         },
         {
           "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -184,18 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
           "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
           "isoDate": "2026-12-04T18:26:00.000Z"
-        },
-        {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-          "isoDate": "2026-12-04T12:41:08.000Z"
-        },
-        {
-          "title": "Game companies told to do more to protect children from loot boxes",
-          "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-          "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
-          "isoDate": "2026-12-04T10:31:29.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-05T19:54:44.073Z"
+          "isoDate": "2026-12-06T05:58:01.730Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Invalid character in entity name\nLine: 58\nColumn: 58\nChar: =",
-          "isoDate": "2026-12-05T19:54:41.427Z"
+          "isoDate": "2026-12-06T05:58:00.856Z"
         },
         {
           "title": "The Ups and Downs of Robot Sounds",
@@ -329,6 +329,11 @@
           "summary": ""
         },
         {
+          "title": "BAR  4-1  CEL",
+          "link": "",
+          "summary": ""
+        },
+        {
           "title": "VIL  3-1  REA",
           "link": "",
           "summary": ""
@@ -374,11 +379,6 @@
           "summary": ""
         },
         {
-          "title": "DEP  1-5  BAR",
-          "link": "",
-          "summary": ""
-        },
-        {
           "title": "CLASIFICACIÓN",
           "link": "",
           "summary": ""
@@ -389,7 +389,7 @@
           "summary": ""
         },
         {
-          "title": " 1  BAR  15  14  0  1  58  17  41  42",
+          "title": " 1  BAR  16  15  0  1  62  18  44  45",
           "link": "",
           "summary": ""
         },
@@ -459,7 +459,7 @@
           "summary": ""
         },
         {
-          "title": "15  CEL  14   2  7  5  12  14  -2  13",
+          "title": "15  CEL  15   2  7  6  13  18  -5  13",
           "link": "",
           "summary": ""
         },
