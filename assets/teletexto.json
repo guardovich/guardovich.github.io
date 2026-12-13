@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:37:23.322Z",
+  "generatedAt": "2026-12-13T11:51:15.818Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
@@ -72,6 +72,12 @@
       "maxItems": 10,
       "items": [
         {
+          "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+          "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+          "isoDate": "2026-12-13T05:05:00.000Z"
+        },
+        {
           "title": "APOD: 2026 December 12 – Phaethon’s Brood",
           "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
           "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
@@ -124,12 +130,6 @@
           "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
           "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
           "isoDate": "2026-12-11T17:03:11.000Z"
-        },
-        {
-          "title": "Airplane Parts and Function",
-          "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-          "isoDate": "2026-12-11T17:02:03.000Z"
         }
       ]
     },
@@ -141,7 +141,7 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-12T21:37:20.500Z"
+          "isoDate": "2026-12-13T11:51:12.352Z"
         },
         {
           "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-12T21:37:22.203Z"
+          "isoDate": "2026-12-13T11:51:14.891Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Invalid character in entity name\nLine: 58\nColumn: 58\nChar: =",
-          "isoDate": "2026-12-12T21:37:21.418Z"
+          "isoDate": "2026-12-13T11:51:13.576Z"
         },
         {
           "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
@@ -324,12 +324,57 @@
       "maxItems": 120,
       "items": [
         {
-          "title": "RESULTADOS (EN DIRECTO)",
+          "title": "RESULTADOS (ÚLTIMOS)",
           "link": "",
           "summary": ""
         },
         {
           "title": "REA  1-1  SAN",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "MÁL  0-6  BAR",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "VIL  2-0  RAY",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "LEV  3-3  ALA",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ELC  0-0  SEV",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "RAY  0-5  ATH",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "SEV  6-1  MÁL",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ATL  5-6  REA",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "GET  0-3  VAL",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ATH  1-1  REA",
           "link": "",
           "summary": ""
         },
