@@ -1,10 +1,40 @@
 {
-  "generatedAt": "2026-12-18T04:04:07.992Z",
+  "generatedAt": "2026-12-18T12:01:16.044Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "In 2026, we asked what TVs were really doing with our data",
+          "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+          "summary": "TV privacy was a major talking point at the end of this year, and will be in to 2027. | Image: Kristen Radtke / The Verge; Shutterstock\t\n\nThe past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems like data collection has only become more careful and more rampant. Now after a season of heightened attention on TV data practices, the question once again becomes: Is anything actually going to change?\nThe impetus for the discourse was a 135-minute video by Gamers Nexus that revealed LG smart TVs were recording and storing information. Some  …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+          "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+          "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. \nRivian is a relative novice in the space while Tesla, for all its setbacks, is widely seen as one of the global leaders in building cars that can drive themselves. For Rivian to catch up, or even credibly compete, it will need its series of risky bets to pay off. \nThose bets include the successful rollout of its new Point to Point supervised driving assistant by …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "title": "TP-Link changed its name to Arqorem in the US",
+          "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+          "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish domestic hardware production in partnership with US manufacturer Key Tronic.\nThe rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024. According to Ar …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-18T11:55:56.000Z"
+        },
+        {
+          "title": "Why people aren’t always onboard with longevity research",
+          "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+          "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+          "isoDate": "2026-12-18T10:00:00.000Z"
+        },
+        {
+          "title": "The shocking methane math of the data center boom",
+          "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+          "isoDate": "2026-12-18T10:00:00.000Z"
+        },
         {
           "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -34,36 +64,6 @@
           "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
           "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link han …\nRead the full story at The Verge.",
           "isoDate": "2026-12-17T22:00:03.000Z"
-        },
-        {
-          "title": "Congress found a guy they’re madder at than Jensen Huang",
-          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-          "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.\nLutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-17T21:56:23.000Z"
-        },
-        {
-          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-          "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-          "summary": "OpenAI canceled plans to unveil the gadget this year.",
-          "isoDate": "2026-12-17T21:45:45.000Z"
-        },
-        {
-          "title": "I’ve tested many Switch 2 controllers, and these are the best",
-          "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-          "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling rumble and a slick design. It’s not perfect, but it’s otherwise the total package in terms of features.\nBut it’d be a disservice to you to call it a day there. There are several third-party models that are cheaper, yet don’t make many compromises in terms of features. I’ve spent time testing a handful of these gamepads, and there’s a small batch of models that I think will satisfy most people, with a range of styles, prices, and features.\nAlmost every controller I’ve included in this guide is compatible with both the Switch 2 and the original Switch (all of them can remotely wake the Switch 2), as well as PC. Each offering also includes better, longer-lasting joystick technology than you’ll get with Nintendo’s flagship controller; the Switch 2 Pro Controller’s potentiometer-based joysticks are prone to degradation over time, after all, but our picks include either Hall effect or TMR joysticks. I’ve highlighted any controller-specific perks in the blurbs below.\nThe best Switch 2 controller for most people\nEasySMX S10\n\n\nScore: 8\n\nProsCons\n\n\nTMR joysticks\namiibo support\nGreat rumble\n\nClicky buttons are divisive\n\n\n\nWhere to Buy:\n\n $59.99 $45.99 at Amazon (black)\n $59.99 at EasySMX\n $59.99 $42.99 at Amazon (white / blue)\n\nSupported platforms: Nintendo Switch 2, Nintendo Switch, PC, Steam Deck, mobile / Connectivity: Bluetooth, wired / Connector type: USB-C / Mappable rear buttons: Yes, two / App customization: No / Rumble: Yes, HD / NFC: Yes / Motion: Yes / Power: Built-in rechargeable 1,200mAh battery / Console wake-up: Yes / Native Switch 2 OS support: No\nThe EasySMX S10 is nearly as capable and comfortable as the Switch 2 Pro Controller, but it’s $30 cheaper at $59.99 (sometimes even less). It’s full of surprises, too, including the best adaptation of Nintendo’s HD rumble that I’ve felt in a third-party controller. It’s among the several options that can remotely wake the Switch 2 from sleep mode via Bluetooth. Lastly, it includes amiibo support.\nHowever, the S10 isn’t a Switch 2 Pro copycat; it’s much grippier, both around the grips and on its stick caps. Button presses and trigger pulls feel different from most other controllers, too, with a softer press and shorter travel, which is likely to be the most divisive aspect of the S10. One of my favorite aspects of the S10’s design is its swappable eight-way (circular) D-pad, making diagonal attacks in Hollow Knight: Silksong considerably easier to execute than with a four-way D-pad.\nIf I could change one thing about the S10, it’d be the system-level buttons (screenshot, GameChat, and home). They’re crammed awkwardly just below the D-pad and right stick. Sadly, EasySMX didn’t improve upon the button layout with the slightly cheaper S10 Lite, either, which has a similar design but lacks HD rumble and amiibo support. However, it’s unique in that it offers native Switch 2 OS support for its back paddles, meaning you can customize them on a per-game basis by holding down the home button.\nMore recently, EasySMX launched the S05 Pro, a $54.99 wireless controller that ships with a charging dock and has similar features to the S10, albeit without HD rumble. I actually prefer the S05 Pro’s button layout, along with its rubbery grips, two-stage trigger stops, 2.4GHz connectivity option, and extra shoulder buttons. It’s comparable to 8BitDo’s Ultimate 2 controller in a lot of ways, but given neither supports HD rumble, they feel a bit lacking compared to the S10.\nHonorable mentions\nGuliKit TT Pro\n\n\nScore: 7\n\nProsCons\n\n\nAdjustable tension TMR thumbsticks\nQuiet, floating D-pad\n\nRumble falls behind cheaper models\n\n\n\n\nWhere to Buy:\n\n $59.99 at Amazon (TT Pro)\n $69.99 at Amazon (TT Max)\n\nSupported platforms: Nintendo Switch 2, Nintendo Switch, PC, mobile / Connectivity: Bluetooth, wired / Connector type: USB-C / Mappable rear buttons: Yes, four / App customization: Yes / Rumble: Yes / NFC: No / Motion: Yes / Power: Built-in rechargeable battery, 950mAh / Console wake-up: Yes / Native Switch 2 OS support: No\nGuliKit’s newer TT Pro is focused on cramming in more features while keeping the price reasonable. This wireless gamepad features TMR thumbsticks in a PlayStation-style stick layout. And notably, both sticks have adjustable tension (like the Xbox Elite Series 2 controller) via a Phillips head screw that’s revealed once you pop off the stick caps. A tool is included that lets you dial in the sticks to be fast and flighty or have them resist snapping back to their original resting place. It’s great to see in a controller that costs well under $100.\nThe TT Pro has the best floating, eight-way directional pad I’ve used. I play games in the living room while my wife reads, and she can’t hear its quiet yet tactile clicks, even as I’m having a frantic battle in Hollow Knight: Silksong. Like the KingKong 3 Max, the TT Pro features adjustable trigger stops (full Hall effect analog pull or tactile click), and you can install up to four rear paddles to map buttons to. Other niceties include extra face buttons and a tool to remove them in the box (in case you want an Xbox-style face button layout while connected to a PC). It comes in a hard case with a Hyperlink Gen 2 wireless controller adapter, which makes it easier to connect the TT Pro (and myriad other controllers) to your Switch 2.\nAs for how the TT Pro differs from the step-up TT Max, here are the highlights: The Pro doesn’t include extra stick caps of varying heights, nor can its firmware switch between emulating a four- or eight-way D-pad like the Max can (the Pro only supports eight-way).\nMobapad M12 Pro\n\n\nScore: 7\n\nProsCons\n\n\nMore comfortable than Joy-Con 2\nFull-size TMR joysticks and quiet buttons\nNot missing any major features\n\nExpensive\nRumble isn’t quite as enjoyable\n\n\n\nWhere to Buy:\n\n $149.99 $129.99 at Mobapad\n $149.99 $119.99 at Aknes\n\nSupported platforms: Nintendo Switch 2 / Connectivity: Bluetooth, wired (attached) / Connector type: Joy-Con 2 connector / Mappable rear buttons: Yes, two / App customization: Yes / Rumble: Yes, HD / NFC: Yes / Motion: Yes / Power: Built-in rechargeable battery, 800mAh per side / Console wake-up: Yes / Native Switch 2 OS support: No / Mouse mode: Yes\nNintendo’s first-party Joy-Con 2 controllers for the Switch 2 are rather expensive at $99.99 a set. Mobapad’s latest alternative, the M12 Pro, retails for $20 more — a tough sell from the jump — but I recommend them for a few reasons. First, they feature full-size TMR thumbsticks, which are more durable than Nintendo’s. They also offer quiet yet clicky buttons, larger shoulder buttons, and thicker grips. However, unlike Joy-Con controllers, which can be turned sideways to serve as individual gamepads, the M12 Pro’s thick design makes it clear that both sticks are meant to be used vertically.\nMobapad’s rumble matches the delicate jolts of the Joy-Con 2 in some games, but it falls a little flat in others. If you can look past that, the M12 Pro otherwise have feature parity with Nintendo’s official controller, meaning they offer both amiibo and mouse support, motion controls, the ability to remotely wake the Switch 2, and long-lasting battery life. As you’ve likely already realized from the sections above, I’m a stickler for easy-to-learn, system-level buttons, and that’s one area these stumble.\n8BitDo Pro 3 Bluetooth Gamepad\n\n\nScore: 7\n\nProsCons\n\n\nIncludes dock and 2.4GHz dongle\nHighly customizable\nComfortable for small hands\n\nBad rumble\n\n\n\n\nWhere to Buy:\n\n $69.99 $54.99 at Amazon\n $69.99 at 8BitDo\n\nSupported platforms: Nintendo Switch 2, Nintendo Switch, PC, Steam Deck, mobile / Connectivity: Bluetooth, 2.4GHz, wired / Connector type: USB-C / Mappable rear buttons: Yes, two / App customization: Yes / Rumble: Yes / NFC: No / Motion: Yes / Power: Built-in rechargeable 1,000mAh battery / Console wake-up: Yes / Native Switch 2 OS support: No\n8BitDo’s Pro 3 is a great yet slightly pricey Switch 2 Pro alternative with a PlayStation-style stick layout. At $69.99, it’s not as affordable (nor as value-packed) as the top contenders. However, the Pro 3 offers a lot of customization, some of which is cosmetic, while other aspects can impact gameplay.\nIt has a lot going for it, with TMR joysticks, two back paddles, and a total of three shoulder buttons per side thanks to new custom M buttons. Its analog stick caps can be popped off in favor of glossy arcade stick-style nubs, which were my preferred choice in fighting games (plus, they just look cool). Its ABXY buttons can be suctioned off with an included tool to swap the layout as needed, and for visual flair, each controller includes colored buttons to evoke a retro Nintendo console. Also, it has trigger locks, letting you set triggers to have a short, clicky pull or the default travel distance.\nHowever, I’d skip the Pro 3 if you want good rumble feedback. It’s pretty lousy on that front, to the point that I preferred to turn off rumble entirely in games. If you’re considering the similarly priced Ultimate 2 Bluetooth, it also has poor rumble, but it’s a great controller otherwise that offers similar features with an Xbox-style stick layout.\nRead my full 8BitDo Pro 3 review.\nUpdate, December 17th: Adjusted pricing / availability and added Mobapad’s M12 Pro as a Joy-Con 2 alternative. We also removed the Chitu 2 gamepad and the EasySMX S10 Lite.",
-          "isoDate": "2026-12-17T21:00:00.000Z"
-        },
-        {
-          "title": "Celebrate the holidays with this nanoscale Christmas tree",
-          "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-          "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-          "isoDate": "2026-12-17T20:51:14.000Z"
-        },
-        {
-          "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-          "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-          "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally floats between $69.99 and $79.99.\nHoto PixelDrive Cordless Screwdriver\n\nWhere to Buy:\n\n $79.99 $59.99 at Amazon\n $79.99 $59.99 at Hoto (at checkout)\n\nThe PixelDrive splits the difference between a handheld screwdriver and an electric drill, with two speeds, a 2,000mAh battery, and 30 bits that fit neatly inside the included carrying case. The electric screwdriver is also outfitted with a pixelated screen that shows battery life and torque (in six stops ranging from 0.5 to 6Nm), plus a 360-degree LED light for tight spots or dark corners. While it can’t replace a dedicated drill for larger or more involved home projects, it can save you some time and reduce wrist strain while performing light tasks.\nIn addition to the PixelDrive, Hoto has a host of other great tools on sale right now. The Air Pump Pocket, which can inflate tires up to 150PSI and features a digital display, is on sale for $41.98 ($18 off) at Amazon, while its EasyCare Cordless Spin Scrubber, which is great for cleaning your tub or bike, is down to $62.99 at Amazon ($7 off). You can view all of the deals at the brand’s Amazon storefront, or use the code HOTO to save 15 percent when buying directly from Hoto.\nOther deals to consider\nThe Nex Playground has been discounted a few times leading up to the holidays, and it’s currently $239 ($60 off) at Amazon, Best Buy, and Target. The unique, family-oriented console uses a built-in camera to track your movements, opening up a world of games where you jump, dance, and swing your way to victory. However, you will need a Play Pass subscription to access the full suite of games, which costs between $7 and $16 per month depending on how many months you sign up for. Read our review.\nPC gamers looking for a keyboard upgrade might want to check out Logitech’s G515 Lightspeed TKL Wireless, which is on sale for an all-time low of $74.99 ($85 off) at Amazon and Best Buy. With low-profile tactile switches, double-shot PBT keycaps, and a low-latency wireless connection, the G515 is a terrific option for gamers looking for a reasonably priced and well-equipped gaming keyboard.\nNow until 1AM ET tomorrow, December 18th, Iniu’s 20,000mAh power bank is on sale at Best Buy for $27.99 ($22 off). The portable charger’s built-in USB-C cable is great for quickly charging your gadgets or topping off the battery, and there are both USB-C and USB-A ports for all your devices. It supports 45W charging speeds, too, ensuring you’ll have extra time on your laptop to finish that work project or video.",
-          "isoDate": "2026-12-17T20:15:00.000Z"
         }
       ]
     },
@@ -71,6 +71,36 @@
       "header": "120  CIENCIA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Perseverance Update: The Martian Graffiti Artist",
+          "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+          "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.  The rocks of the crater interior […]",
+          "isoDate": "2026-12-18T06:12:30.000Z"
+        },
+        {
+          "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+          "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
+          "isoDate": "2026-12-18T05:05:00.000Z"
+        },
+        {
+          "title": "A Gold View of the Blue Planet",
+          "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+          "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+          "isoDate": "2026-12-18T05:01:00.000Z"
+        },
+        {
+          "title": "Magical leaves and dug-up poetry: Books in brief",
+          "link": "https://www.nature.com/articles/d41586-026-04046-3",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3\nAndrew Robinson reviews five of the best science picks.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "Developing your grant-proposal playbook",
+          "link": "https://www.nature.com/articles/d41586-026-03778-6",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6\nWriting your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
+        },
         {
           "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
           "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
@@ -100,36 +130,6 @@
           "link": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
           "summary": "Science, Volume 394, Issue 6830, December 2026.",
           "isoDate": "2026-12-17T08:00:00.000Z"
-        },
-        {
-          "title": "Eating battery noodles for in-body power",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
-          "summary": "Science, Volume 394, Issue 6830, December 2026.",
-          "isoDate": "2026-12-17T08:00:00.000Z"
-        },
-        {
-          "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
-          "summary": "Science, Volume 394, Issue 6830, December 2026.",
-          "isoDate": "2026-12-17T08:00:00.000Z"
-        },
-        {
-          "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
-          "summary": "Science, Volume 394, Issue 6830, December 2026.",
-          "isoDate": "2026-12-17T08:00:00.000Z"
-        },
-        {
-          "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
-          "summary": "Science, Volume 394, Issue 6830, December 2026.",
-          "isoDate": "2026-12-17T08:00:00.000Z"
-        },
-        {
-          "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R",
-          "summary": "Science, Volume 394, Issue 6830, December 2026.",
-          "isoDate": "2026-12-17T08:00:00.000Z"
         }
       ]
     },
@@ -141,25 +141,25 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-18T04:03:59.567Z"
+          "isoDate": "2026-12-18T12:01:13.798Z"
+        },
+        {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+          "isoDate": "2026-12-18T11:56:13.000Z"
         },
         {
           "title": "Anthropic unveils hundreds of potential biological AI discoveries",
           "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
           "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-          "isoDate": "2026-12-18T03:17:44.000Z"
+          "isoDate": "2026-12-18T07:06:04.000Z"
         },
         {
           "title": "Crypto thefts soar past $9bn to new high, researchers say",
           "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
           "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
           "isoDate": "2026-12-18T02:13:28.000Z"
-        },
-        {
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-          "isoDate": "2026-12-18T00:32:48.000Z"
         },
         {
           "title": "Amazon versus Walmart – the race for faster delivery",
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-18T04:04:06.778Z"
+          "isoDate": "2026-12-18T12:01:15.229Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-18T04:04:00.903Z"
+          "isoDate": "2026-12-18T12:01:14.249Z"
         },
         {
           "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
