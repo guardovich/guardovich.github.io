@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-18T21:37:59.054Z",
+  "generatedAt": "2026-12-19T03:59:04.221Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday's release of Apps Lab, there's finally a solution to that.\nI'm writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and  …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-18T23:47:42.000Z"
+        },
+        {
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+          "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+          "isoDate": "2026-12-18T23:23:02.000Z"
+        },
+        {
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nSkydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed. …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-18T23:04:08.000Z"
+        },
+        {
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "isoDate": "2026-12-18T22:55:08.000Z"
+        },
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them.\nThat could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-18T22:37:33.000Z"
+        },
+        {
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "isoDate": "2026-12-18T21:59:31.000Z"
+        },
         {
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
           "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -28,42 +64,6 @@
           "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
           "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99.\nVampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros.-like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul …\nRead the full story at The Verge.",
           "isoDate": "2026-12-18T19:01:12.000Z"
-        },
-        {
-          "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-          "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-          "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-          "isoDate": "2026-12-18T18:41:54.000Z"
-        },
-        {
-          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-          "isoDate": "2026-12-18T17:59:32.000Z"
-        },
-        {
-          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-          "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-          "isoDate": "2026-12-18T17:45:32.000Z"
-        },
-        {
-          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-          "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-          "isoDate": "2026-12-18T17:23:52.000Z"
-        },
-        {
-          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-          "isoDate": "2026-12-18T17:00:22.000Z"
-        },
-        {
-          "title": "Edible \"battery noodles\" used to power implants",
-          "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-          "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-          "isoDate": "2026-12-18T17:00:17.000Z"
         }
       ]
     },
@@ -72,64 +72,64 @@
       "maxItems": 10,
       "items": [
         {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies ",
-          "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-          "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-          "isoDate": "2026-12-18T20:21:49.000Z"
+          "title": "ERROR cargando feed",
+          "link": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+          "summary": "Unexpected close tag\nLine: 5\nColumn: 7\nChar: >",
+          "isoDate": "2026-12-19T03:58:57.871Z"
         },
         {
-          "title": "NASA Takes Quantum Communications to Skies",
-          "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-          "isoDate": "2026-12-18T19:22:10.000Z"
+          "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+          "link": "https://www.nature.com/articles/s41586-026-11216-w",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w\nAuthor Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "Space Station Festivities",
-          "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-          "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-          "isoDate": "2026-12-18T17:10:13.000Z"
+          "title": "Magical leaves and dug-up poetry: Books in brief",
+          "link": "https://www.nature.com/articles/d41586-026-04046-3",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3\nAndrew Robinson reviews five of the best science picks.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-          "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-          "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-          "isoDate": "2026-12-18T16:56:28.000Z"
+          "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+          "link": "https://www.nature.com/articles/s41586-026-11410-w",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w\nAuthor Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "EIC: Earth Science Technology Office",
-          "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-          "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-          "isoDate": "2026-12-18T16:00:00.000Z"
+          "title": "Briefing Chat: What's in store for AI in 2027?",
+          "link": "https://www.nature.com/articles/d41586-026-04172-y",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y\nWe hear what scientists at the NeurIPS AI conference think the next year holds.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-          "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-          "isoDate": "2026-12-18T15:42:24.000Z"
+          "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+          "link": "https://www.nature.com/articles/d41586-026-04162-0",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0\nStone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-          "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-          "isoDate": "2026-12-18T15:27:54.000Z"
+          "title": "The nostalgia trap",
+          "link": "https://www.nature.com/articles/d41586-026-04091-y",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-y\nBetter by design.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-          "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
-          "isoDate": "2026-12-18T15:26:35.000Z"
+          "title": "The setbacks that catapulted these 14 scientists to career success",
+          "link": "https://www.nature.com/articles/d41586-026-04073-0",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0\nUndiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-          "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-          "isoDate": "2026-12-18T15:23:15.000Z"
+          "title": "Developing your grant-proposal playbook",
+          "link": "https://www.nature.com/articles/d41586-026-03778-6",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6\nWriting your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "LEAP: Legged Exploration Across the Plume",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-          "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
-          "isoDate": "2026-12-18T15:22:51.000Z"
+          "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+          "link": "https://www.nature.com/articles/d41586-026-03912-4",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4\nFunding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
         }
       ]
     },
@@ -141,7 +141,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-18T21:37:53.838Z"
+          "isoDate": "2026-12-19T03:58:58.965Z"
+        },
+        {
+          "title": "Tech Now",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+          "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+          "isoDate": "2026-12-19T01:00:00.000Z"
         },
         {
           "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -190,12 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
           "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
           "isoDate": "2026-12-17T14:03:48.000Z"
-        },
-        {
-          "title": "England's esports team crowned champions of Europe",
-          "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-          "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-          "isoDate": "2026-12-17T13:05:17.000Z"
         }
       ]
     },
@@ -228,9 +228,27 @@
           "isoDate": "2026-12-18T08:00:00.000Z"
         },
         {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "link": "https://openai.com/business/customer-stories/qodo",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
+        },
+        {
           "title": "Market beyond your means",
           "link": "https://openai.com/index/market-beyond-your-means",
           "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "isoDate": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "link": "https://openai.com/index/faster-inference-with-etched",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
           "isoDate": "2026-12-18T00:00:00.000Z"
         },
         {
@@ -244,24 +262,6 @@
           "link": "https://openai.com/index/global-post-election-report",
           "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
           "isoDate": "2026-12-17T17:00:00.000Z"
-        },
-        {
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "link": "https://openai.com/business/customer-stories/perfectted",
-          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-          "isoDate": "2026-12-17T00:00:00.000Z"
-        },
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "summary": "",
-          "isoDate": "2026-12-16T20:03:38.000Z"
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "summary": "",
-          "isoDate": "2026-12-16T16:00:35.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-18T21:37:57.876Z"
+          "isoDate": "2026-12-19T03:59:02.937Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-18T21:37:54.709Z"
+          "isoDate": "2026-12-19T03:59:00.195Z"
         },
         {
           "title": "Powering Progress With Renewable Energy",
