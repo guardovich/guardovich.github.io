@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-19T20:54:18.690Z",
+  "generatedAt": "2026-12-20T03:47:49.940Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+          "isoDate": "2026-12-19T21:46:30.000Z"
+        },
         {
           "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
           "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
@@ -58,12 +64,6 @@
           "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
           "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
           "isoDate": "2026-12-18T23:23:02.000Z"
-        },
-        {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nSkydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed. …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-18T23:04:08.000Z"
         }
       ]
     },
@@ -141,7 +141,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-19T20:54:13.608Z"
+          "isoDate": "2026-12-20T03:47:44.519Z"
+        },
+        {
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "isoDate": "2026-12-20T00:40:33.000Z"
+        },
+        {
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+          "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+          "isoDate": "2026-12-19T23:05:29.000Z"
         },
         {
           "title": "Tech Now",
@@ -184,18 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
           "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
           "isoDate": "2026-12-18T00:02:50.000Z"
-        },
-        {
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-          "isoDate": "2026-12-17T23:22:33.000Z"
-        },
-        {
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-          "isoDate": "2026-12-17T14:03:48.000Z"
         }
       ]
     },
@@ -273,13 +273,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-19T20:54:17.672Z"
+          "isoDate": "2026-12-20T03:47:48.557Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-19T20:54:15.090Z"
+          "isoDate": "2026-12-20T03:47:45.737Z"
+        },
+        {
+          "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+          "link": "https://spectrum.ieee.org/california-deepfake-law",
+          "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes.\n\nStarting in January 2027, the California AI Transparency Act (CAITA) is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video, and ensure that users can read them. These machine-readable labels are relatively new: Since last August, CAITA has required the large generative AI providers, such as OpenAI, to add such labels to AI-generated images, audio, and video. California plans to keep ratcheting up the pressure: As of January 2028, it will require camera and smartphone makers to offer watermarking on their devices.\nBecause California is central to technology markets worldwide, 2027 is the year that engineers will have to field the software and hardware needed to reveal deepfakes and ensure that it’s durable enough to survive the rough and tumble of the internet.\nFrom metadata to durable provenance\nCAITA requires companies to make the origin of a file and any unauthorized modifications easy for end users to see, but the law’s wording allows multiple ways of achieving that. One way is to add metadata to media files that the creator cryptographically signs. But because that metadata layer is accessible to anyone, it’s also easy to remove or modify. Another method, called watermarking, secretly modifies data inside the media file, unlike a conventional photographer’s visible watermark on a photo. A consumer is unlikely to notice this type of watermark, and an adversary will have difficulty detecting or modifying it. When labeled digital files become the default, consumers will know to suspect any file missing such a label to be fake. The European Union implemented requirements similar to California’s in 2026.\nThe ideas predate the laws. In 2021, Adobe, Microsoft, and other firms created the Coalition for Content Provenance and Authenticity (C2PA), to develop an open technical standard for signing digital content, akin to the digital certificates that web browsers use to verify a website publisher’s identity.\n“We are checking the story,” –Tina Nikoukhah, GetReal vice-president of research\nBut when LinkedIn began implementing C2PA labels, it had trouble capturing metadata from different hardware makers. Sociologist David Evan Harris at the University of California, Berkeley, tested devices from Google, Leica, Nikon, and Sony and found that their metadata-capture tools sometimes failed or mislabeled photos. “I spent a lot of time trying to get [one company’s camera] to work, then finally got a [company official] to admit, ‘Oh yeah, it’s a little bit broken,’” Harris says.\nHe discovered, for instance, that converting one camera’s RAW file to JPEG in Adobe Lightroom stripped the C2PA credentials for LinkedIn’s purposes. JPEGs from Google Pixel phones carried inaccurate origin metadata.\n“Google did not do the C2PA implementation right,” says digital-forensics researcher Hany Farid of Dartmouth College and cofounder of GetReal Security, a startup developing deepfake-detection tools. “These are complicated things, but it’s fixable.”\nWatermarking and storytelling\nThe job of fixing digital provenance will probably require more than just metadata. Watermarks are more tamper-resistant than metadata. And because watermarks are embedded within the media, they’re more resilient to the kind of cropping, compression, and transmission that can interfere with metadata. Nicolas Bodin, the CEO of AI detection and watermarking firm Label4.AI, in Paris, goes even further: “For provenance, the only approach robust enough to do the job is watermarking. For everything that was never marked, you need forensic detection.”\nBut watermarking comes with signal-processing and cryptographic trade-offs, says Bodin. Embedding resilient watermarks increases computing costs and latency during encoding and decoding. And if you make a watermark too strong or reuse it without implementing a secret key, it may be detectable by a consumer or an adversary. That creates a new risk: If attackers reverse-engineer the watermark generator, they can forge provenance signals.\nCompanies will also need to agree on standards to make watermarks interoperable. In October 2026, Google offered public access to its SynthID watermark-checking site for images, video, and audio from a handful of generative-AI makers. Other companies and organizations will need to back Google’s approach or introduce their own watermarking system for an industry standard to emerge.\nCalifornia may have taken the lead in detecting and fighting deepfakes. But it will have to pick up the pace in order to defeat the emerging threat of real-time deepfakes, says GetReal’s vice president of research Tina Nikoukhah. The same technique used to harmlessly change your background on video calls can also be used to swap in someone else’s face or voice in real time. Fraudsters are already using the technology in job interviews and in investment scams.\nGetReal is identifying the underlying mathematical transformations in the altered video, to allow its customers to decide if the transformations match the purpose of the call. “We are checking the story,” Nikoukhah says.",
+          "isoDate": "2026-12-19T14:00:01.000Z"
         },
         {
           "title": "Powering Progress With Renewable Energy",
@@ -310,12 +316,6 @@
           "link": "https://spectrum.ieee.org/tryengineering-at-20",
           "summary": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities, with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global ecosystem of educational resources, volunteer programs, student experiences, and professional development opportunities that help inspire the next generation of technology innovators.\nTryEngineering’s 20th anniversary this year provided an opportunity not only to reflect on the program’s history but also to showcase how it evolves to meet the needs of learners, educators, and volunteers. The 20 Ways to Celebrate 20 Years web page highlights new partnerships, resources, programs, and opportunities for engagement.\nThroughout the anniversary year, TryEngineering celebrated its history through events, resources, and storytelling initiatives showcasing how the program has evolved.\nDuring U.S. Engineers Week in February, TryEngineering hosted the 20 Years of TryEngineering Impact webinar exploring the origins of the program and highlighting milestones. Attendees were introduced to a newly developed interactive timeline showcasing the evolution of TryEngineering, from early days of the Teacher In-Service Program and the TryEngineering.org website in 2006 to more recent initiatives including STEM Grants, STEM Champions, Educator Sessions, TryEngineering OnCampus, and the IEEE STEM Summit.\n During IEEE Day in October, the Celebrating 20 Years of TryEngineering webinar brought together members of the program’s team to reflect on its impact and share their favorite initiatives.\nThe activities reinforced that although the programs and initiatives have evolved, TryEngineering’s core mission remains unchanged: empowering educators and volunteers who inspire students to explore engineering and technology.\nSTEM book series and games\nOne of the most significant themes of this anniversary year was innovation. In August, TryEngineering partnered with the Lerner Publishing Group to launch Tomorrow’s Technology With TryEngineering Powered by IEEE, a six-book series designed for readers ages 8 to 12. The collection introduces young learners to topics including artificial intelligence, semiconductors, communications technology, electric vehicles, ocean engineering, and signal processing.\nDeveloped in collaboration with several IEEE societies and councils, the books transform complex technical concepts into age-appropriate learning experiences through real-world examples, engineering challenges, and career exploration opportunities. Unlike many TryEngineering resources accessed primarily online, the book series expands the program’s reach into classrooms, libraries, and homes, providing additional pathways for children ages 8 to 12.\nThe anniversary year also saw the launch of Locke’s Gambit, an online STEM puzzle strategy game developed through a multiyear collaboration with Field Day Lab at the University of Wisconsin-Madison. Set in a futuristic science-fiction world of a spacebound microchip fabrication plant, the game introduces students to semiconductor manufacturing through interactive storytelling, problem-solving, and engineering challenges.\nThrough new partnerships, educational resources, volunteer initiatives, student programs, and professional development opportunities, the program continues to evolve while remaining true to its founding mission.\nRather than focusing on a single topic, Locke’s Gambit immerses players in multiple aspects of semiconductor development, including materials research, chip design, fabrication, and supply chain management as puzzles. The game was developed with input from educators, semiconductor professionals, IEEE volunteers, and student testers, helping to ensure that its complex engineering concepts remained accurate and accessible.\nKeysight Technologies again partnered with TryEngineering to develop and share lessons with educators globally. Two AI lesson plans were added to the electronics collection. Train Your Tree: How AI Learns to Decide is for young learners, and Level Up With AI: Designing Intelligent Game Systems is designed for advanced students.\nTryEngineering expanded its partnership with MathWorks through the Bright Beats Challenge, a hands-on lesson that introduces students to signal processing concepts using microbit technology and MATLAB. By transforming light into sound and digital images into music, students explore engineering concepts through creativity, accessibility, and problem-solving.\nExpanding opportunities for educators and students\nTryEngineering educator sessions returned for the third year, bringing teachers together for professional development experiences at Arizona State University, the University of Florida, and the University of Minnesota. Sessions also were held in Egypt, Greece, and Guatemala. Educators explored classroom-ready lessons on semiconductors and AI while touring advanced research and fabrication facilities.\nThe IEEE TryEngineering Summer Institute experienced its largest year yet through a new partnership with the National Student Leadership Conference. More than 1,000 students participated in engineering-focused summer programs on university campuses in the United States, introducing learners to aerospace, AI, biotechnology, cybersecurity, and engineering.\nAs TryEngineering has evolved over the years, such programs have helped move the initiative beyond digital resources, creating opportunities for hands-on learning, mentorship, career exploration, and direct engagement with engineering professionals.\nPowered by volunteers and community\nA defining element of TryEngineering’s success remains its strong connection to the global IEEE volunteer community.\nThe IEEE TryEngineering STEM grant program, launched in 2021, provides funding to IEEE volunteers who develop and expand outreach initiatives in their communities. This year the program awarded nearly US $83,000 across 70 projects spanning multiple regions and fields of interest. Since its inception, the program has funded 272 initiatives and distributed more than $329,000 in support of volunteer-led outreach.\nThis year’s STEM grant program was supported by the IEEE Foundation, the IEEE Computer, Communications, Information Theory, and Signal Processing societies, and IEEE Women in Engineering.\nCollaboration remained another key theme this year. Through a partnership with EPICS in IEEE, TryEngineering continued supporting the Service Learning Grant Program for Educators, which empowers teachers to lead their students to identify challenges in their communities and develop engineering solutions.\nThe year culminated with the annual IEEE STEM Summit, which welcomed more than 800 participants representing 106 countries. The two-day virtual event in October featured keynote presentations from IEEE Life Fellow Sergios Theodoridis, professor emeritus at the National and Kapodistrian University of Athens, who explored opportunities and risks associated with AI. David Gagnon, founder of the Field Day lab, discussed how video games can support engineering learning. Former NASA astronaut Jeffrey Hoffman, an MIT professor of aeronautics and astronautics, shared insights from his five space shuttle missions including one that included the historic repair of the Hubble Space Telescope.\nNew offerings in the works\nTryEngineering continues to demonstrate that engineering education extends far beyond classrooms, textbooks, and websites. Through new partnerships, educational resources, volunteer initiatives, student programs, and professional development opportunities, the program continues to evolve while remaining true to its founding mission.\nAs TryEngineering looks to the future, the focus remains on creating pathways for students to discover engineering, supporting educators with quality resources, and empowering IEEE volunteers to inspire future innovators around the world.",
           "isoDate": "2026-12-14T19:00:01.000Z"
-        },
-        {
-          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-          "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation.\nISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors.\nTwo Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast. They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars.\nGVE was cofounded by IEEE Member Ifeanyi Orajaka, Chuka Eze, and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for residential, commercial and industrial clients as well smart utility management solutions.\nDarway Coast, cofounded by brothers Henry and Augustine Ureh, develops and installs scalable, cost-effective minigrid and microgrid solutions to underserved communities in eight states across Nigeria.\nOrajaka and Henry Ureh met in 2013 and have been friends ever since. Their companies were two of five renewable energy concerns chosen in April by the International Finance Corporation (IFC) and Norfund, the Norwegian investment fund for developing countries, to receive a joint US $83.2 million financing package. The other companies are Prado Power, PriVida Power, and StarTimes Energy. Together, they plan to develop 315 solar hybrid minigrid sites, connecting nearly 500,000 households and businesses.\nThat is approximately 3 million people who will gain access to reliable renewable energy—some of whom have never had steady electricity.\n“ISV’s vision is to reach as many of the nearly 800 million underserved people worldwide as possible,” says Rajan Kapur, an IEEE senior member and president of IEEE Smart Village. “People without access to reliable power also lack access to the productive use of electricity to improve their lives. While the path ahead is challenging, the success of the companies and nonprofits we invested in early, like GVE and Darway Coast, illuminates our way forward.”\nA one-page plan and no capital\nThe idea for GVE began as a one-page document written in 2009 by Orajaka, Eze, and Onyekwelu. They were classmates at the Federal University of Technology Owerri, in Nigeria, and had just completed an undergraduate internship at a multinational oil company in southern Nigeria’s Niger Delta. They’d worked in the field, testing, repairing, and maintaining generators, electrical motors, and pumps. Driving through the region, they passed community after community with no electricity—which sparked an idea.\nWriting the concept for what would eventually become GVE was “by far one of the most audacious things we did as young engineering students,” Orajaka says. “To think, as undergraduate students, we could attempt to address the scale of the energy poverty in our country was ambitious.”\nThey called the proposal Project Spread the Light. Their concept of powering rural homes with solar minigrids was meant to be replicated by others, but their ambition persisted. The three students built a solar-powered 6-kilowatt minigrid that supplied power to about 60 homes in one of the villages they visited during their undergraduate internship.\n“Entrepreneurship is a lonely journey; with IEEE Smart Village, no entrepreneur needs to walk alone.” —Rajan Kapur, ISV president\nThat same year, they entered their idea in the inaugural IEEE Presidents’ Change the World Competition in 2009. (The competition, which was for students who had developed solutions to real-world problems, is no longer held.) Their minigrid concept received the Outstanding Student Humanitarian Prize of $1,000.\nBy 2012, Orajaka and his cofounders had solidified their concept paper as a social enterprise: GVE. That year the program that would become ISV provided a seed grant of $44,521, alongside $30,000 from the Bank of Industry’s Access to Renewable Energy Project. The program helps Nigerian businesses transition from fossil fuels to sustainable power.\nThe grants funded the development of GVE’s minigrid in Egbeke, a community in Rivers State. The minigrid consisted of 6 kilowatts-peak (kWp) of solar PV, a 6-kilovolt-ampere (kVA) hybrid inverter capacity, and 19.2 kilowatt-hours of battery storage. It served 60 households and businesses.\nIn 2014, with additional support from the U.S. African Development Foundation and ISV, GVE added two 9.5-kWp minigrid plants, bringing Egbeke to 25 kWp total and 180 more connections.\nHelping solve Nigeria’s energy poverty\nHenry Ureh grew up in Lagos, Nigeria, with what he calls an “epileptic power supply.” At times, his home went without electricity for up to two months.\nThat sparked his interest in electrical engineering, he says, because he wanted to help provide his community and others with reliable power.\nUreh earned bachelor’s and master’s degrees in EE in 2010 from California Polytechnic State University, in San Luis Obispo, specializing in power systems and power electronics. After graduation, he worked at a utility company, a consulting firm, and a renewable energy development company.\nWith the experience he gained in those roles, he felt ready to address energy poverty in Nigeria. While splitting his time between the United States and Nigeria, he founded Darway Coast with his brother. In 2019 they launched their first minigrid.\nHenry Ureh’s first instinct was to fix Nigeria’s national grid to make it more reliable. But during two years of research, he learned that the country’s power sector was in the middle of being privatized and faced major political, technical, and regulatory hurdles.\n“I realized very quickly that distributed energy resources like minigrids would work better,” he says.\nWhat crystallized that realization was ISV. Ureh had been an IEEE member since college and began volunteering for the organization in 2016. He reviewed scholarship and travel-grant applications for its annual conference. What changed his company’s direction were the people he met doing his volunteer work.\n“Seeing how other developers were using microgrids to transform communities sparked an idea,” Ureh says. Orajaka was one of those developers, and GVE’s work inspired Ureh to pursue a minigrid strategy.\nWith early ISV support, Darway Coast started small, focusing on replacing kerosene, candles, and gasoline/diesel-generated electricity with nonpolluting renewables. Darway’s initial ISV grant established hybrid solar minigrid systems to power homes and health centers. The company has since grown to more than 40 minigrids, impacting 9,000 customers and creating 1,500 jobs.\nClimbing the financing ladder\nOrajaka and Ureh say finding funding is one of the toughest parts about starting a company—especially in Nigeria, Ureh says, because the energy sector’s risk profile made commercial financing almost impossible to attract, no matter how good the pipeline looked.\n“ISV provided some of the seed grants we used in building our first phase of projects,” he says. “With proof-of-concept projects in place and operating, we were able to attract more funding.”\nUreh has a name for what worked: blended finance. It was long-term capital at lower interest rates, paired with targeted grants.\n“Those are quite effective for us as developers in solving these types of problems,” he says.\nOrajaka emphasizes that no single thing made GVE bankable, pointing instead to continuous improvement, transparency, and resilience. In 2015, after its success in Egbeke, the company received $65,535 from ISV. Between 2016 and 2019, the GVE received $4.2 million across a mix of grants, seed equity, and concessional and convertible debt. Between 2020 and 2025, it raised $9.4 million. This year, alongside the IFC and Norfund facility, GVE is closing a $17 million project equity round that will bring its total funding since inception to roughly $43 million.\nExpanding beyond small villages\nSince receiving their first grants, both startups now do more than help remote villages. In 2023 GVE connected the Wuse market, a dense commercial cluster in Nigeria’s capital of Abuja, to a 1-megawatt microgrid linked to the existing grid. John Kerry, then the U.S. special presidential envoy for climate, visited the market to commemorate the project.\nSince that success, Nigeria’s electricity regulator has raised the ceiling for interconnected minigrids from 1 MW to 10 MW, and to 5 MW for isolated minigrid sites. Orajaka credits the change in part to what Wuse and comparable projects successfully demonstrated.\nDarway Coast made a similar move in interconnected minigrids. It now works with distribution companies on the technology in urban and semi-urban areas, sizing systems to cover the gap between what the grid delivers and what customers need. To date, 26 minigrids have been installed.\n“Let’s say we go into a community, and they currently get 8 hours of power a day,” Ureh says. “We size our system to be able to complement the gap between 8 and 24 hours.”\nNigeria’s government has been an active partner, Orajaka says. Support has come through the country’s electrification project, an initiative aimed at delivering energy access to underserved communities. The World Bank–funded Distributed Access through Renewable Energy Scale-up program also provides ongoing support. DARES is a $750 million initiative to provide new or improved electricity connections to more than 17 million Nigerians.\nThe IFC and Norfund financing, announced in April, is helping the companies continue their mission.\n“Access to reliable electricity allows us to expand our operations, support local businesses, and create jobs in the communities we serve,” Ureh said in a PV Magazine article when the deal was announced.\nScaling the ISV ecosystem\nOrajaka’s advice to entrepreneurs receiving funding from ISV is not about the technology.\n“Entrepreneurship is hard and takes passion, integrity, and resilience,” he says. “These are what keep a founder anchored to the reason why they started. Being part of an ecosystem like ISV, that keeps supporting you whenever there is a need, is priceless.”\nGVE plans to grow to about 340 employees by the end of 2028, up from 70. The company also will expand from eight states to 10, it says.\nOrajaka began by providing 6 kilowatts in one village and is targeting a gigawatt of distributed renewable assets by 2040.\nUreh is motivated as well. His goals for Darway Coast include electrifying a total of 300,000 homes and businesses and reaching more than 1 million Nigerians by 2030.\n“The scale of the energy poverty challenge is great. ISV initiatives are lighting a path on how to solve this problem,” Kapur says. “Our programs have experienced significant progress, but their scale needs to be multiplied many times over for lasting success. IEEE societies, volunteers, donors, and partners continue to make ISV’s transformative work possible, demonstrating that engineering excellence, combined with well-chosen support, can create lasting change in the world’s underserved communities.\n“Entrepreneurship is a lonely journey; with ISV, no entrepreneur needs to walk alone.”",
-          "isoDate": "2026-12-11T19:00:01.000Z"
         }
       ]
     },
@@ -324,12 +324,57 @@
       "maxItems": 120,
       "items": [
         {
-          "title": "RESULTADOS (EN DIRECTO)",
+          "title": "RESULTADOS (ÚLTIMOS)",
           "link": "",
           "summary": ""
         },
         {
-          "title": "BAR  2-0  REA",
+          "title": "BAR  3-0  REA",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "OSA  1-3  VIL",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "VAL  0-2  ESP",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "SEV  4-0  SAN",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ESP  1-1  CEL",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "REA  5-0  OSA",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "REA  2-0  GET",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "DEP  1-1  ATH",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ATL  2-2  VAL",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "REA  1-1  SAN",
           "link": "",
           "summary": ""
         },
@@ -344,7 +389,7 @@
           "summary": ""
         },
         {
-          "title": " 1  BAR  18  17  0  1  70  18  52  51",
+          "title": " 1  BAR  18  17  0  1  71  18  53  51",
           "link": "",
           "summary": ""
         },
@@ -374,7 +419,7 @@
           "summary": ""
         },
         {
-          "title": " 7  REA  18   8  1  9  28  36  -8  25",
+          "title": " 7  REA  18   8  1  9  28  37  -9  25",
           "link": "",
           "summary": ""
         },
