@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:47:49.940Z",
+  "generatedAt": "2026-12-20T11:41:10.972Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
@@ -72,6 +72,12 @@
       "maxItems": 10,
       "items": [
         {
+          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+          "isoDate": "2026-12-20T05:05:00.000Z"
+        },
+        {
           "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
           "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
           "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
@@ -124,12 +130,6 @@
           "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
           "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
           "isoDate": "2026-12-18T16:00:00.000Z"
-        },
-        {
-          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-          "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-          "isoDate": "2026-12-18T15:42:24.000Z"
         }
       ]
     },
@@ -141,7 +141,7 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-20T03:47:44.519Z"
+          "isoDate": "2026-12-20T11:41:06.485Z"
         },
         {
           "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-20T03:47:48.557Z"
+          "isoDate": "2026-12-20T11:41:09.891Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-20T03:47:45.737Z"
+          "isoDate": "2026-12-20T11:41:07.206Z"
         },
         {
           "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
@@ -329,26 +329,6 @@
           "summary": ""
         },
         {
-          "title": "BAR  3-0  REA",
-          "link": "",
-          "summary": ""
-        },
-        {
-          "title": "OSA  1-3  VIL",
-          "link": "",
-          "summary": ""
-        },
-        {
-          "title": "VAL  0-2  ESP",
-          "link": "",
-          "summary": ""
-        },
-        {
-          "title": "SEV  4-0  SAN",
-          "link": "",
-          "summary": ""
-        },
-        {
           "title": "ESP  1-1  CEL",
           "link": "",
           "summary": ""
@@ -375,6 +355,26 @@
         },
         {
           "title": "REA  1-1  SAN",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "MÁL  0-6  BAR",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "VIL  2-0  RAY",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "LEV  3-3  ALA",
+          "link": "",
+          "summary": ""
+        },
+        {
+          "title": "ELC  0-0  SEV",
           "link": "",
           "summary": ""
         },
