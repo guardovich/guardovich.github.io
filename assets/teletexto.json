@@ -1,69 +1,69 @@
 {
-  "generatedAt": "2026-12-22T00:04:57.622Z",
+  "generatedAt": "2026-12-22T13:32:15.902Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
         {
-          "title": "Nvidia scandal propels Congress to crack down on chip exports",
-          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-21T23:05:26.000Z"
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
+          "isoDate": "2026-12-22T13:27:18.000Z"
         },
         {
-          "title": "Congress approves warrantless surveillance — but swears change is coming",
-          "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-          "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to sign the extension into law.\nBut, as is often the case with FISA, there's a catch: Section 702 is extended only until mid-June, at which point it will lapse unless Congress reauthorizes it again. This isn't the first time Congress has kicked the FISA can d …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-21T22:37:01.000Z"
+          "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
+          "isoDate": "2026-12-22T13:10:00.000Z"
         },
         {
-          "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-          "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-          "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-          "isoDate": "2026-12-21T22:11:56.000Z"
+          "title": "Xbox is down, stopping users from signing in and playing games",
+          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+          "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently working to bring systems back online.\n\"We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account said on X. \"Thank you for your patience.\"\nSome of the issues r …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-22T13:07:33.000Z"
         },
         {
-          "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-          "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-          "summary": "Developers are turning free data export into shareable cards.",
-          "isoDate": "2026-12-21T21:44:38.000Z"
+          "title": "The Arc browser is dead. It’s also everywhere",
+          "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+          "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it. Second, there weren't many of those people, and there probably never would be.\nAt its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-22T13:00:00.000Z"
         },
         {
-          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-          "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default.\nThis week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-21T21:42:20.000Z"
+          "title": "The danger in Surprise",
+          "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+          "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning to convert a 418,400-square-foot warehouse on the outskirts of town into a 1,500-bed immigrant detention facility. \"It's very hard to shut up student council kids,\" she told me, but everyone went silent.\nOvers knew the warehouse well; she walked past it every day on her way to school. The two buildings were only a little over a  …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-22T12:30:00.000Z"
         },
         {
-          "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-          "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-          "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-          "isoDate": "2026-12-21T21:31:05.000Z"
+          "title": "The smart home in 2026 was all talk",
+          "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+          "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the state of smart home voice assistants in a nutshell: They've gotten chattier and better at understanding what we say, but they still don't really understand our homes.\nI spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. This new breed of generative AI-powered assistants, which arrived in millions of homes this …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-22T12:00:00.000Z"
         },
         {
-          "title": "When AI can outthink us, what still makes humans special?",
-          "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-          "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-          "isoDate": "2026-12-21T21:08:03.000Z"
+          "title": "Meta Muses can now talk to each other",
+          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-22T10:41:22.000Z"
         },
         {
-          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-          "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-          "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th.\nThe black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including Mount Sharp where the rover is currently ascending. As part of its mission, Odyssey served as a communications relay between rovers on the planet's surface and Earth. Other images feature cratered landscapes as well as a patch of sand dunes identified using Odyssey's Thermal Emission Imaging System …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-21T20:50:41.000Z"
+          "title": "AI in science: 5 existential questions, answered",
+          "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+          "isoDate": "2026-12-22T10:00:00.000Z"
         },
         {
-          "title": "Robots build solar farms as US solar power growth faces labor shortage",
-          "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-          "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-          "isoDate": "2026-12-21T20:29:59.000Z"
+          "title": "MIT Technology Review’s most popular stories of 2026",
+          "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+          "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.    Before we dive into whatever 2027 may hold,…",
+          "isoDate": "2026-12-22T10:00:00.000Z"
         },
         {
-          "title": "Why biologists sense an AI reckoning ahead",
-          "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-          "isoDate": "2026-12-21T19:26:41.000Z"
+          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+          "isoDate": "2026-12-22T03:49:39.000Z"
         }
       ]
     },
@@ -71,6 +71,48 @@
       "header": "120  CIENCIA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+          "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+          "isoDate": "2026-12-22T05:05:00.000Z"
+        },
+        {
+          "title": "Job satisfaction trends need a closer look",
+          "link": "https://www.nature.com/articles/d41586-026-04182-w",
+          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w\nJob satisfaction trends need a closer look",
+          "isoDate": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "title": "What is the function of consciousness? The answer could shape AI",
+          "link": "https://www.nature.com/articles/d41586-026-04185-7",
+          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7\nWhat is the function of consciousness? The answer could shape AI",
+          "isoDate": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "title": "Scientific responsibility does not end at publication",
+          "link": "https://www.nature.com/articles/d41586-026-04183-9",
+          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9\nScientific responsibility does not end at publication",
+          "isoDate": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "title": "Journals mustn’t penalize authors who use AI for language support",
+          "link": "https://www.nature.com/articles/d41586-026-04184-8",
+          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8\nJournals mustn’t penalize authors who use AI for language support",
+          "isoDate": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "title": "Fixing a hole in vertebrate evolution",
+          "link": "https://www.nature.com/articles/d41586-026-04097-6",
+          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6\nThe vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.",
+          "isoDate": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+          "isoDate": "2026-12-21T23:43:48.000Z"
+        },
         {
           "title": "NASA Awards Contracts to Expand Moon Base Development",
           "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
@@ -88,48 +130,6 @@
           "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
           "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
           "isoDate": "2026-12-21T21:05:16.000Z"
-        },
-        {
-          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-          "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-          "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-          "isoDate": "2026-12-21T20:28:21.000Z"
-        },
-        {
-          "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back ",
-          "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-          "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-          "isoDate": "2026-12-21T20:25:40.000Z"
-        },
-        {
-          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-          "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-          "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-          "isoDate": "2026-12-21T19:56:24.000Z"
-        },
-        {
-          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-          "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-          "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-          "isoDate": "2026-12-21T16:36:57.000Z"
-        },
-        {
-          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-          "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-          "isoDate": "2026-12-21T15:00:28.000Z"
-        },
-        {
-          "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-          "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-          "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-          "isoDate": "2026-12-21T05:05:00.000Z"
-        },
-        {
-          "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-          "link": "https://www.nature.com/articles/s41586-026-11555-8",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8\nAuthor Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-          "isoDate": "2026-12-21T00:00:00.000Z"
         }
       ]
     },
@@ -141,7 +141,25 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-22T00:04:53.458Z"
+          "isoDate": "2026-12-22T13:32:13.101Z"
+        },
+        {
+          "title": "Major Xbox outage stops some gamers from logging in and playing games",
+          "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+          "isoDate": "2026-12-22T12:44:31.000Z"
+        },
+        {
+          "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+          "isoDate": "2026-12-22T11:56:42.000Z"
+        },
+        {
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "isoDate": "2026-12-22T02:55:57.000Z"
         },
         {
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -178,24 +196,6 @@
           "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
           "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
           "isoDate": "2026-12-19T01:00:00.000Z"
-        },
-        {
-          "title": "007 will return - James Bond game sequel revealed to be in the works",
-          "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-          "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-          "isoDate": "2026-12-18T18:08:57.000Z"
-        },
-        {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-          "isoDate": "2026-12-18T16:25:48.000Z"
-        },
-        {
-          "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-          "isoDate": "2026-12-18T15:20:54.000Z"
         }
       ]
     },
@@ -203,6 +203,12 @@
       "header": "160  INTELIGENCIA ARTIFICIAL",
       "maxItems": 10,
       "items": [
+        {
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+          "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+          "isoDate": "2026-12-22T10:00:00.000Z"
+        },
         {
           "title": "Introducing OpenAI Voyager",
           "link": "https://openai.com/index/voyager",
@@ -220,6 +226,12 @@
           "link": "https://openai.com/index/next-generation-game-development",
           "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
           "isoDate": "2026-12-21T05:44:00.000Z"
+        },
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "isoDate": "2026-12-21T00:00:00.000Z"
         },
         {
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -250,18 +262,6 @@
           "link": "https://openai.com/index/introducing-gpt-live-1-2",
           "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
           "isoDate": "2026-12-18T08:00:00.000Z"
-        },
-        {
-          "title": "Market beyond your means",
-          "link": "https://openai.com/index/market-beyond-your-means",
-          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-          "isoDate": "2026-12-18T00:00:00.000Z"
-        },
-        {
-          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "link": "https://openai.com/business/customer-stories/qodo",
-          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-          "isoDate": "2026-12-18T00:00:00.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-22T00:04:56.131Z"
+          "isoDate": "2026-12-22T13:32:15.008Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-22T00:04:54.684Z"
+          "isoDate": "2026-12-22T13:32:14.297Z"
         },
         {
           "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
