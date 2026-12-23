@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2026-12-23T04:54:47.085Z",
+  "generatedAt": "2026-12-23T13:09:28.785Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "The year wearables got creepy",
+          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+          "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count.\nBut that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and deliberately launching them during a politically turbulent time when \"many civil society groups that we would expect to attack us would have their resources focused on other concerns.\" A few months later, Wired reported that code for the unreleased feature was already hidden inside of Meta's app.\nThe public responded with  …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-23T13:00:00.000Z"
+        },
+        {
+          "title": "Meta is glasslighting me on smart glasses privacy",
+          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "summary": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect.\nThis was strange because I've been closely covering Meta's AI glasses for years, and I'd never once heard Meta mention this.\nIt was Google's new smart glasses that prompted Meta to reach out. In a recent An …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-23T12:30:00.000Z"
+        },
+        {
+          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+          "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+          "isoDate": "2026-12-23T12:00:55.000Z"
+        },
+        {
+          "title": "Ars Technica's top video games of 2026",
+          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+          "summary": "Wait, were there games released this year that weren't GTA VI?",
+          "isoDate": "2026-12-23T12:00:48.000Z"
+        },
+        {
+          "title": "No human in the loop",
+          "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local \"campus\" in the morning, sit down with your laptop, and open up Timeback, a software platform that will supposedly \"2x\" your learning compared to your peers in \"normal school.\" The CEO of Alpha ha …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "title": "This $99 phone has a vibe-codable OS",
+          "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch.\nThat's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-23T10:39:56.000Z"
+        },
+        {
+          "title": "This astrophysicist’s techniques could reveal the very first stars",
+          "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+          "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoctoral…",
+          "isoDate": "2026-12-23T10:00:00.000Z"
+        },
         {
           "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
           "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
@@ -22,48 +64,6 @@
           "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
           "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
           "isoDate": "2026-12-22T22:30:19.000Z"
-        },
-        {
-          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-          "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-          "isoDate": "2026-12-22T20:54:28.000Z"
-        },
-        {
-          "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-          "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-          "summary": "The privilege escalation flaw dates back to December 2018.",
-          "isoDate": "2026-12-22T20:30:45.000Z"
-        },
-        {
-          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-          "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-          "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-          "isoDate": "2026-12-22T19:55:05.000Z"
-        },
-        {
-          "title": "Mathematicians challenge OpenAI to show its receipts",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-          "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\nNow, exasperated mathemati …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-22T19:43:10.000Z"
-        },
-        {
-          "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-          "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally.\n\"We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account said on X. \"Thank you for your patience.\"\nAround noon ET, Microsoft said the issues were resolved, and Xbox CTO Scott Van Vliet tweeted that \"some of the cloud servers that run XBOX servi …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-22T19:33:44.000Z"
-        },
-        {
-          "title": "Live-action Legend of Zelda gets first trailer",
-          "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-          "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-          "isoDate": "2026-12-22T19:30:18.000Z"
-        },
-        {
-          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-          "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-          "summary": "Big Walk, a game in which you walk a lot and talk little. | Image: Panic\t\n\nLike clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year (and beyond). Prices vary considerably from one title to the next, and while we have certainly seen some of these titles on sale for less, it’s still a solid opportunity to add to your backlog.\nAt the top of my personal list are two multiplayer titles, Big Walk ($14.99 $19.99) and Marathon ($19.99 $39.99), which couldn’t be more different. House House’s Big Walk is a cooperative puzzle game that’s built largely around proximity voice chat, whereas Marathon, Bungie’s new-ish live-service title, is an unforgiving extraction shooter obsessed with loot, lore, and tense shootouts. Other 2026 standouts included in the sale are Resident Evil Requiem ($38.99 $69.99), 007 First Light ($34.99 $69.99), Star Wars: Galactic Racer ($41.99 $59.99), and Queens Domain ($15.99 $19.99), a throwback first-person dungeon crawler.\nBig Walk\n\nWhere to Buy:\n\n $19.99 $14.99 at Steam\n\nAs for older games, there’s a lot to choose from. Marvel’s card-based tactics game from ‘22, Midnight Suns, is down to $5.99 ($54 off), while Spyro Reignited Trilogy is going for a cool $3.99 ($36 off). You can also grab Yakuza Kiwami and Yakuza Kiwami 2 for $1.99 apiece ($18 off), or, if you haven’t visited the sci-fi dystopia that is Night City, you can get the Ultimate Edition of Cyberpunk 2077 for $33.10 (about $57 off). Now, here’s hoping you have some time off to play them all.\nMore ways to save today\nIf you need a last-minute stocking stuffer, the CMF Buds Neo are down to $19.99 ($5 off) at Amazon and Walmart, nearly matching their best price to date. Nothing’s budget-friendly earbuds won’t rival a pair of AirPods or pricier models, but they carry an IP54 rating and offer a lot for the price, including an attractive two-tone design, active noise cancellation, multipoint connectivity, support for Google Fast Pair, and up to 52 hours of playback.\nIf you’re as excited about FromSoftware’s upcoming Switch 2 exclusive as some folks at The Verge are, you still have time to preorder Nintendo’s Duskbloods-themed Switch 2 from Best Buy and Nintendo for $519.999 ahead of the multiplayer game’s March 18th release date. Sure, the limited edition console doesn’t really offer anything other than a slick black-and-red design and some so-called bloodline symbols on the back, but hey, I expect Nintendo’s very goth console will sell out in the coming months.\nThe ChillPill, Shark’s new battery-powered fan, is on sale at Amazon and SharkNinja’s online storefront for an all-time low of $119.99 ($30 off), matching its second-best price to date. The personal cooling device is similar to some other imitators we’ve seen lately; however, Shark’s offering also doubles as a dry-touch mister you can wear, clip to a bag, or use on a tabletop. It also packs a “cryo-inspired” metal cooling plate, which you can press directly against your skin like an ice pack that actually stays cool.",
-          "isoDate": "2026-12-22T17:49:44.000Z"
         }
       ]
     },
@@ -71,6 +71,30 @@
       "header": "120  CIENCIA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+          "isoDate": "2026-12-23T05:05:00.000Z"
+        },
+        {
+          "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+          "link": "https://www.nature.com/articles/d41586-026-04157-x",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x\nYossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
+          "isoDate": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "title": "PubPeer to pay moderators as numbers of comments climb",
+          "link": "https://www.nature.com/articles/d41586-026-04105-9",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9\nThe peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
+          "isoDate": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "title": "Lost in the machine: what AI still can’t translate",
+          "link": "https://www.nature.com/articles/d41586-026-04021-y",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y\nArtificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
+          "isoDate": "2026-12-23T00:00:00.000Z"
+        },
         {
           "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
           "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -106,30 +130,6 @@
           "link": "https://www.nature.com/articles/d41586-026-04182-w",
           "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w\nJob satisfaction trends need a closer look",
           "isoDate": "2026-12-22T00:00:00.000Z"
-        },
-        {
-          "title": "What is the function of consciousness? The answer could shape AI",
-          "link": "https://www.nature.com/articles/d41586-026-04185-7",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7\nWhat is the function of consciousness? The answer could shape AI",
-          "isoDate": "2026-12-22T00:00:00.000Z"
-        },
-        {
-          "title": "Scientific responsibility does not end at publication",
-          "link": "https://www.nature.com/articles/d41586-026-04183-9",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9\nScientific responsibility does not end at publication",
-          "isoDate": "2026-12-22T00:00:00.000Z"
-        },
-        {
-          "title": "Spider bites in the spotlight",
-          "link": "https://www.nature.com/articles/d41586-026-03729-1",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1\nAwareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
-          "isoDate": "2026-12-22T00:00:00.000Z"
-        },
-        {
-          "title": "Journals mustn’t penalize authors who use AI for language support",
-          "link": "https://www.nature.com/articles/d41586-026-04184-8",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8\nJournals mustn’t penalize authors who use AI for language support",
-          "isoDate": "2026-12-22T00:00:00.000Z"
         }
       ]
     },
@@ -141,7 +141,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-23T04:54:41.485Z"
+          "isoDate": "2026-12-23T13:09:25.856Z"
+        },
+        {
+          "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+          "isoDate": "2026-12-23T12:36:17.000Z"
+        },
+        {
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+          "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+          "isoDate": "2026-12-23T09:57:01.000Z"
         },
         {
           "title": "Why TV prices are beating inflation",
@@ -184,18 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
           "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
           "isoDate": "2026-12-21T20:46:23.000Z"
-        },
-        {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "isoDate": "2026-12-21T15:54:41.000Z"
-        },
-        {
-          "title": "I asked an AI bot to make my phone calls. Here's what happened",
-          "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-          "isoDate": "2026-12-20T00:40:33.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-23T04:54:45.809Z"
+          "isoDate": "2026-12-23T13:09:27.840Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-23T04:54:42.922Z"
+          "isoDate": "2026-12-23T13:09:26.922Z"
         },
         {
           "title": "AI’s Next New Thing Could Be an Old Idea",
