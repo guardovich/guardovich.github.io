@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-23T22:36:23.578Z",
+  "generatedAt": "2026-12-24T04:59:29.142Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "In Memoriam: Clint Eastwood",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+          "isoDate": "2026-12-23T23:10:59.000Z"
+        },
         {
           "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
           "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
@@ -58,12 +64,6 @@
           "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
           "summary": "Users can opt out of recommendations.",
           "isoDate": "2026-12-23T17:20:38.000Z"
-        },
-        {
-          "title": "The problem with crop-based jet fuel",
-          "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-          "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-          "isoDate": "2026-12-23T17:00:00.000Z"
         }
       ]
     },
@@ -71,6 +71,12 @@
       "header": "120  CIENCIA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+          "isoDate": "2026-12-23T22:42:08.000Z"
+        },
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
           "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
@@ -124,12 +130,6 @@
           "link": "https://www.nature.com/articles/d41586-026-03946-8",
           "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8\nIn a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.",
           "isoDate": "2026-12-23T00:00:00.000Z"
-        },
-        {
-          "title": "Improving our historical record",
-          "link": "https://www.nature.com/articles/d41586-026-04093-w",
-          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w\nCausal relationships.",
-          "isoDate": "2026-12-23T00:00:00.000Z"
         }
       ]
     },
@@ -141,13 +141,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-23T22:36:20.008Z"
+          "isoDate": "2026-12-24T04:59:26.654Z"
         },
         {
           "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
           "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-          "isoDate": "2026-12-23T21:48:33.000Z"
+          "isoDate": "2026-12-23T23:54:02.000Z"
         },
         {
           "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -216,6 +216,12 @@
           "isoDate": "2026-12-23T00:00:00.000Z"
         },
         {
+          "title": "A Sonnet for Another Machine",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "isoDate": "2026-12-23T00:00:00.000Z"
+        },
+        {
           "title": "MIT community members elected to the National Academy of Inventors for 2026",
           "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
           "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
@@ -256,12 +262,6 @@
           "link": "https://openai.com/index/voyager",
           "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
           "isoDate": "2026-12-21T14:00:00.000Z"
-        },
-        {
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "link": "https://openai.com/index/gpt-ada-physics",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "isoDate": "2026-12-21T06:00:00.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-23T22:36:22.413Z"
+          "isoDate": "2026-12-24T04:59:28.341Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-23T22:36:21.015Z"
+          "isoDate": "2026-12-24T04:59:27.530Z"
         },
         {
           "title": "Guarding the Planet from Solar Storms",
