@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:30:10.669Z",
+  "generatedAt": "2026-12-26T04:44:06.016Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
@@ -75,7 +75,7 @@
           "title": "ERROR cargando feed",
           "link": "https://www.nature.com/nature.rss",
           "summary": "Unexpected close tag\nLine: 59\nColumn: 7\nChar: >",
-          "isoDate": "2026-12-25T22:30:04.103Z"
+          "isoDate": "2026-12-26T04:44:02.593Z"
         },
         {
           "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -141,7 +141,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-25T22:30:04.857Z"
+          "isoDate": "2026-12-26T04:44:03.160Z"
+        },
+        {
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+          "isoDate": "2026-12-26T00:15:05.000Z"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
@@ -190,12 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
           "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
           "isoDate": "2026-12-22T17:21:29.000Z"
-        },
-        {
-          "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-          "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-          "isoDate": "2026-12-22T11:56:42.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-25T22:30:08.975Z"
+          "isoDate": "2026-12-26T04:44:05.209Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-25T22:30:05.903Z"
+          "isoDate": "2026-12-26T04:44:04.138Z"
         },
         {
           "title": "IEEE Commemorates 150 Years of the Telephone",
