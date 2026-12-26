@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-26T04:44:06.016Z",
+  "generatedAt": "2026-12-26T12:29:50.934Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
       "maxItems": 10,
       "items": [
+        {
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.\nI tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC 400 4Matic. Both models are compelling, but the Mercedes surprised me as being likely the better all-around SUV, even if it manages closer to 340 miles on a charge. The Mercedes becomes the most purely luxurious EV in the compact SUV class, with an astute ride-and-handling balance, a sumptuous interior, and a dazzling wide-scre …\nRead the full story at The Verge.",
+          "isoDate": "2026-12-26T12:00:00.000Z"
+        },
         {
           "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
           "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
@@ -58,12 +64,6 @@
           "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
           "summary": "Watching Earth from spacecraft to understand what living planets look like.",
           "isoDate": "2026-12-24T15:00:23.000Z"
-        },
-        {
-          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\nEntrepreneur alleges that Meta …\nRead the full story at The Verge.",
-          "isoDate": "2026-12-24T13:08:03.000Z"
         }
       ]
     },
@@ -75,7 +75,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.nature.com/nature.rss",
           "summary": "Unexpected close tag\nLine: 59\nColumn: 7\nChar: >",
-          "isoDate": "2026-12-26T04:44:02.593Z"
+          "isoDate": "2026-12-26T12:29:47.397Z"
+        },
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+          "isoDate": "2026-12-26T05:05:00.000Z"
         },
         {
           "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -124,12 +130,6 @@
           "link": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
           "summary": "Science, Volume 394, Issue 6831, December 2026.",
           "isoDate": "2026-12-24T08:00:00.000Z"
-        },
-        {
-          "title": "Erratum for the Research Article “Ultrathin polymer membranes with locked intrinsic microporosity for hydrocarbon fractionation”",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aeo5076?af=R",
-          "summary": "Science, Volume 394, Issue 6831, December 2026.",
-          "isoDate": "2026-12-24T08:00:00.000Z"
         }
       ]
     },
@@ -141,7 +141,7 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-26T04:44:03.160Z"
+          "isoDate": "2026-12-26T12:29:47.702Z"
         },
         {
           "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-26T04:44:05.209Z"
+          "isoDate": "2026-12-26T12:29:49.798Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-26T04:44:04.138Z"
+          "isoDate": "2026-12-26T12:29:48.733Z"
         },
         {
           "title": "IEEE Commemorates 150 Years of the Telephone",
