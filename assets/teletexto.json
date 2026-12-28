@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:54:11.701Z",
+  "generatedAt": "2026-12-28T04:56:01.911Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
@@ -75,13 +75,31 @@
           "title": "ERROR cargando feed",
           "link": "https://www.nature.com/nature.rss",
           "summary": "Unexpected close tag\nLine: 59\nColumn: 7\nChar: >",
-          "isoDate": "2026-12-27T21:54:08.033Z"
+          "isoDate": "2026-12-28T04:55:55.220Z"
         },
         {
-          "title": "ERROR cargando feed",
-          "link": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
-          "summary": "Unexpected close tag\nLine: 5\nColumn: 7\nChar: >",
-          "isoDate": "2026-12-27T21:54:07.899Z"
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+          "isoDate": "2026-12-27T05:05:00.000Z"
+        },
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+          "isoDate": "2026-12-26T05:05:00.000Z"
+        },
+        {
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+          "isoDate": "2026-12-25T05:05:00.000Z"
+        },
+        {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+          "isoDate": "2026-12-24T10:00:00.000Z"
         },
         {
           "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
@@ -112,24 +130,6 @@
           "link": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
           "summary": "Science, Volume 394, Issue 6831, December 2026.",
           "isoDate": "2026-12-24T08:00:00.000Z"
-        },
-        {
-          "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
-          "summary": "Science, Volume 394, Issue 6831, December 2026.",
-          "isoDate": "2026-12-24T08:00:00.000Z"
-        },
-        {
-          "title": "Erratum for the Research Article “Ultrathin polymer membranes with locked intrinsic microporosity for hydrocarbon fractionation”",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aeo5076?af=R",
-          "summary": "Science, Volume 394, Issue 6831, December 2026.",
-          "isoDate": "2026-12-24T08:00:00.000Z"
-        },
-        {
-          "title": "Erratum for the Research Article “Device-independent quantum key distribution over 100 km with single atoms”",
-          "link": "https://www.science.org/doi/abs/10.1126/science.aeo9981?af=R",
-          "summary": "Science, Volume 394, Issue 6831, December 2026.",
-          "isoDate": "2026-12-24T08:00:00.000Z"
         }
       ]
     },
@@ -141,7 +141,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-27T21:54:08.560Z"
+          "isoDate": "2026-12-28T04:55:55.963Z"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "isoDate": "2026-12-28T03:37:58.000Z"
+        },
+        {
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+          "isoDate": "2026-12-28T00:20:31.000Z"
         },
         {
           "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -184,18 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
           "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
           "isoDate": "2026-12-23T00:01:37.000Z"
-        },
-        {
-          "title": "Tech Life",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-          "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-          "isoDate": "2026-12-22T22:30:00.000Z"
-        },
-        {
-          "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-          "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-          "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-          "isoDate": "2026-12-22T17:21:29.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-27T21:54:10.565Z"
+          "isoDate": "2026-12-28T04:56:00.355Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-27T21:54:09.624Z"
+          "isoDate": "2026-12-28T04:55:57.415Z"
         },
         {
           "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
