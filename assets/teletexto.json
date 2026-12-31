@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:17:16.503Z",
+  "generatedAt": "2026-12-31T05:09:24.646Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
@@ -141,7 +141,19 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-30T23:17:13.610Z"
+          "isoDate": "2026-12-31T05:09:20.199Z"
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "isoDate": "2026-12-31T04:30:42.000Z"
+        },
+        {
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "isoDate": "2026-12-31T01:52:39.000Z"
         },
         {
           "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -184,18 +196,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
           "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
           "isoDate": "2026-12-28T00:20:31.000Z"
-        },
-        {
-          "title": "German voice actors who fear being dubbed out of existence by AI",
-          "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-          "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-          "isoDate": "2026-12-26T00:15:05.000Z"
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "isoDate": "2026-12-25T14:01:20.000Z"
         }
       ]
     },
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-30T23:17:15.620Z"
+          "isoDate": "2026-12-31T05:09:23.580Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-30T23:17:14.480Z"
+          "isoDate": "2026-12-31T05:09:21.084Z"
         },
         {
           "title": "11 Engineering Milestones to Expect in 2027",
