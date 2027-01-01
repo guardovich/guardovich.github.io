@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:11:06.903Z",
+  "generatedAt": "2027-01-01T05:33:07.576Z",
   "pages": {
     "101": {
       "header": "101  TECNOLOGÍA",
@@ -72,6 +72,12 @@
       "maxItems": 10,
       "items": [
         {
+          "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "link": "https://www.nasa.gov/news-release/nasa/",
+          "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+          "isoDate": "2027-01-01T03:02:03.000Z"
+        },
+        {
           "title": "What’s Up: January 2027 Skywatching Tips from NASA",
           "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
           "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
@@ -124,12 +130,6 @@
           "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
           "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
           "isoDate": "2026-12-30T05:05:00.000Z"
-        },
-        {
-          "title": "Counting Down to 2027: Two",
-          "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-          "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-          "isoDate": "2026-12-30T05:00:00.000Z"
         }
       ]
     },
@@ -141,7 +141,7 @@
           "title": "ERROR cargando feed",
           "link": "https://www.reutersagency.com/feed/?best-topics=technology",
           "summary": "Invalid character in entity name\nLine: 74\nColumn: 41\nChar: &",
-          "isoDate": "2026-12-31T23:11:04.253Z"
+          "isoDate": "2027-01-01T05:33:02.259Z"
         },
         {
           "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -273,13 +273,13 @@
           "title": "ERROR cargando feed",
           "link": "https://www.brookings.edu/topic/technology/feed/",
           "summary": "Invalid character in entity name\nLine: 86\nColumn: 559\nChar:  ",
-          "isoDate": "2026-12-31T23:11:05.979Z"
+          "isoDate": "2027-01-01T05:33:06.589Z"
         },
         {
           "title": "ERROR cargando feed",
           "link": "https://theconversation.com/global/topics/technology-12/articles.rss",
           "summary": "Unencoded <\nLine: 31\nColumn: 7043\nChar: =",
-          "isoDate": "2026-12-31T23:11:05.132Z"
+          "isoDate": "2027-01-01T05:33:03.642Z"
         },
         {
           "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
